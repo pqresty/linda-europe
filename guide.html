@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Линда · Как пользоваться исследованием</title>
+<style>
+@font-face{font-family:Manrope;font-weight:200 800;src:url(manrope.woff2) format('woff2');font-display:swap}
+:root{--ink:#132e4a;--blue:#195997;--sea:#006354;--line:#d5e0e9}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:500 16px/1.6 Manrope,Arial,sans-serif;font-variant-numeric:tabular-nums;background:#f6f9fc}
+html{scroll-padding-top:22px}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #cd8127;outline-offset:3px}
+h1,h2,h3,p{margin:0}p+p,p+details,ol+p{margin-top:13px}
+h1,h2,h3{font-weight:770;line-height:1.2;letter-spacing:-.032em}
+h1{font-size:clamp(29px,4vw,47px);max-width:31ch}h2{font-size:clamp(22px,2.7vw,29px);margin-bottom:16px}
+h3{font-size:18px;margin:21px 0 7px}
+.wrap{width:min(1120px,91%);margin:auto}
+header{background:#102b46;color:white;border-bottom:4px solid #5cccb8}
+header .wrap{padding:34px 0 36px}
+header .meta{color:#92e1d3;letter-spacing:.01em;font-size:14px;font-weight:650;margin-bottom:12px}
+header p{max-width:78ch;margin-top:12px;color:#d9e7f6}
+main.wrap{display:grid;grid-template-columns:235px minmax(0,1fr);gap:clamp(28px,5vw,76px);align-items:start}
+aside{position:sticky;top:16px;padding:34px 0;max-height:94vh;overflow:auto}
+aside strong{display:block;color:#42617d;margin-bottom:10px;font-size:14px}
+aside a{display:block;color:#255072;font-size:15px;line-height:1.35;padding:9px 0;text-decoration:none}
+aside a:hover{text-decoration:underline}
+section{padding:34px 0;border-bottom:1px solid var(--line)}
+ol,ul{padding:0 0 0 24px;margin:13px 0}li{margin:8px 0}li::marker{font-weight:800;color:var(--sea)}
+a.jump{font-weight:740;color:var(--sea);display:inline-block;margin:13px 18px 0 0}
+.example{border-left:3px solid #3da690;background:#e6f4f1;padding:13px 18px;margin:16px 0 3px;color:#154f4a}
+.demo{background:white;border:1px solid var(--line);border-radius:8px;overflow:auto;margin:17px 0 8px}
+table{width:100%;text-align:right;border-spacing:0;font-size:14px;white-space:nowrap}th,td{padding:11px 12px;border-bottom:1px solid #e3eaf0}
+th{text-align:right;font-size:13px;color:#33516d;background:#e5edf5}
+th:first-child,td:first-child{text-align:left;font-weight:750}th:last-child,td:last-child{background:#dbf2ed;color:#075c51;font-weight:760}tr:last-child td{border-bottom:0}
+small,.small{font-size:13px;color:#485f77;display:block}
+details{border-bottom:1px solid var(--line);padding:11px 0}
+summary{font-weight:750;cursor:pointer;color:#154e7f}
+details p{font-size:15px;margin-top:8px}
+.groupList details a{font-size:13px;margin:6px 12px 0 0;display:inline-block}
+.groupList details p b{color:#335875}
+footer{padding:27px 0 44px;color:#42617d;font-size:14px}
+@media(max-width:820px){
+ main.wrap{display:block}aside{padding:15px 0;position:static;display:flex;flex-wrap:wrap;gap:6px 16px;border-bottom:1px solid var(--line)}
+ aside a{padding:4px 0;font-size:14px}aside strong{display:none}header .wrap{padding:25px 0}
+ section{padding:24px 0}body{font-size:15px}th,td{padding:10px 7px;font-size:13px}header .meta{font-size:12px}
+}
+@media print{body{background:white;font-size:11pt}header{background:white;color:var(--ink)}header p,header .meta{color:#243d53}main.wrap{display:block}aside,.pubNav,.jump{display:none}section{padding:14px 0}h2,h3,summary{break-after:avoid}.example,.demo,details{break-inside:avoid}details::details-content{display:block;content-visibility:visible}table{white-space:normal}}
+
+.pubNav{background:#0b1f35;color:#cedff1;margin:0;border-bottom:1px solid #ffffff24;font:650 13px/1.3 Manrope,Arial,sans-serif}
+.pubNav .pubInner{margin:auto;display:flex;align-items:stretch;max-width:1450px;width:94%;gap:26px}
+.pubNav .pubInner a{color:inherit;display:flex;align-items:center;padding:11px 0 9px;border-bottom:3px solid transparent;text-decoration:none;min-height:44px;font:inherit;white-space:nowrap;letter-spacing:0}
+.pubNav .pubInner a:hover,.pubNav .pubInner a:focus-visible{color:white;border-color:#acc5e4}
+.pubNav .pubInner a[aria-current]{color:#fff;border-color:#77d6c6}
+.pubNav .pubInner a:last-child{margin-left:auto}
+.pubNav .pubInner a:focus-visible{outline:2px solid #f7bd4e;outline-offset:-2px}
+.pubNav .pubInner .narrow{display:none}
+@media(max-width:620px){.pubNav .pubInner{gap:16px;font-size:12px}.pubNav .pubInner .wide{display:none}.pubNav .pubInner .narrow{display:inline}}
+@media(max-width:360px){.pubNav .pubInner{gap:10px;font-size:11px}}
+@media print{.pubNav{display:none}}
+@media(max-width:720px){.pubNav .pubInner{gap:13px;font-size:12px}.pubNav .pubInner .wide{display:none}.pubNav .pubInner .narrow{display:inline}}@media(max-width:355px){.pubNav .pubInner{gap:8px;font-size:11px}}
+</style><link rel="icon" type="image/svg+xml" href="symbol.svg"></head>
+<body><div class="pubNav" role="navigation" aria-label="Исследования Линды"><div class="pubInner"><a href="./"><span class="wide">Рейтинг городов</span><span class="narrow">Города</span></a><a href="spotify.html"><span class="wide">Спрос и Spotify</span><span class="narrow">Спрос и Spotify</span></a><a href="guide.html" aria-current="page"><span class="wide">Как пользоваться</span><span class="narrow">Гайд</span></a><a href="downloads.html"><span class="wide">Скачать материалы ↓</span><span class="narrow">Скачать ↓</span></a></div></div>
+<header id="top"><div class="wrap"><div class="meta">Линда　/　Европа　/　Гайд к версии 8</div>
+<h1>Как пользоваться исследованием</h1>
+<p>Начните с подтверждённых концертов в городе. Затем проверьте, кто приезжал повторно, что уже объявлено на 2027 год и какие данные есть у Spotify.</p></div></header>
+<main class="wrap"><aside aria-label="Содержание"><strong>В этом гайде</strong>
+<a href="#start">Быстрый старт</a><a href="#dates">Анонсы 2027</a><a href="#proof">Фильтры и статусы</a><a href="#acts">Группы и солисты</a><a href="#links">Все объединения</a><a href="#risk">Отмены и зрители</a><a href="#people">Население</a><a href="#spotify">Spotify и спрос</a><a href="#files">Скачать данные</a></aside>
+<div>
+<section id="start"><h2>Как выбрать города для первого сравнения</h2>
+<ol><li>Откройте <a href="./#cities">рейтинг городов</a>. На старте выбраны подтверждённые концерты основной выборки за период с 1 января 2022 по 15 декабря 2026 года.</li>
+<li>В меню <b>Страны</b> отметьте одну или несколько стран. Европейские места сохранятся. Для поиска отдельного города используйте поле рядом.</li>
+<li>Нажмите на заголовок года для сортировки за этот год. Чтобы оставить в таблице только один прошлый год, выберите его в поле <b>Год</b>. Нажмите <b>Прошлое</b>, чтобы вернуть сортировку по сумме за выбранный период.</li>
+<li>Откройте город. В разделе <b>Рейтинг артистов в городе</b> видны имена и частота выступлений. Внизу карточки есть даты, свидетельства и ссылки.</li></ol>
+<p>Чтобы сравнить города по более близкому Линде репертуару, откройте <b>Фильтры → Артисты → Рок и поп 1990-х и 2000-х</b>. Проверьте, сохранится ли порядок при исключении самых активных гастролёров. Кнопка <b>Сбросить</b> вернёт исходную таблицу.</p>
+<a class="jump" href="./#cities">Открыть рейтинг →</a></section>
+<section id="dates"><h2>Как читать столбец «Анонсы 2027»</h2>
+<p>Голубые ячейки показывают прошлое. Зелёный столбец справа показывает планы на 2027 год. Ни одна из этих будущих дат не увеличивает итог прошлого, среднее в год и число выступавших артистов.</p>
+<div class="demo"><table><thead><tr><th>Город</th><th>Прошлое</th><th>Анонсы 2027</th></tr></thead><tbody><tr><td>Белград</td><td>90</td><td>4</td></tr><tr><td>Берлин</td><td>79</td><td>7</td></tr><tr><td>Прага</td><td>78</td><td>3</td></tr></tbody></table></div>
+<small>Основная выборка, только подтверждённые концерты в прошлом. Календарь зафиксирован 16 декабря 2026 года.</small>
+<div class="example">По истории лидирует Белград. Нажмите на заголовок «Анонсы 2027», и первым станет Берлин. Нажмите на цифру 7, чтобы открыть семь заявленных дат и их источники.</div>
+<p>При сортировке по прошлому пять городов с анонсами и без подтверждённых концертов остаются в конце таблицы без номера. В исходной выборке это Аугсбург, Вюрцбург, Дуйсбург, Ильсфельд и Мангейм. При сортировке по анонсам место получают все города с планами на выбранный год.</p>
+<p>Зелёный столбец учитывает страну, город, артиста, тип программы, выборку и исключения. Он всегда охватывает весь 2027 год при сравнении с прошлым. Условия о доказательствах проведения, новизне проверки и конкретном прошлом годе применяются к истории.</p>
+<ul><li><b>Только прошедшее</b> оставляет анонсы 2027 для сравнения.</li>
+<li><b>Всё вместе</b> показывает прошлое и отдельные анонсы на конец 2026 года и на 2027 год. При включении этого режима из подтверждённых проверьте статус. Он переключится на все заявления без отмен.</li>
+<li><b>Только анонсы</b> показывает календарь с 16 декабря 2026 года. В итог входят только будущие даты. Выберите год 2027 для одного календарного года.</li></ul>
+<p>Вкладка <b>Анонсы 2026–27</b> сразу открывает расписание всех программ из всей базы. Поэтому там больше строк, чем в основной концертной выборке. Чтобы увидеть планы с текущими фильтрами, используйте зелёные ячейки или выгрузку <b>↓ Анонсы</b>.</p>
+<a class="jump" href="./#plans">Сортировать по анонсам →</a><a class="jump" href="./#calendar">Календарь 2027 →</a></section>
+<section id="proof"><h2>Какие даты включены</h2>
+<p>Фильтры периода, типа программы и статуса можно комбинировать. Сначала выберите период, затем тип, потом уровень подтверждения.</p>
+<h3>Тип мероприятия</h3>
+<ul><li><b>Только концерты</b> охватывает рок, поп, рэп, электронику, авторскую музыку, акустику, трибьюты и локальные фестивали. Классика доступна в отдельной выборке.</li>
+<li><b>Всё кроме концертов</b> показывает театр, стендап, лекции, творческие вечера, шоу и другие программы.</li>
+<li><b>Все мероприятия</b> открывает меню <b>Детализация</b>. Например, можно оставить только лекции.</li></ul>
+<h3>Статус</h3>
+<ul><li><b>Состоялись с подтверждением.</b> В базе есть свидетельство проведения. В меню <b>Фильтры → Подтверждение</b> можно ограничиться, например, записями с видео.</li>
+<li><b>Анонсы без подтверждения.</b> Для прошлых дат известна афиша, но исход не установлен. Для будущих дат это действующие на момент среза анонсы.</li>
+<li><b>Все заявленные без отмен.</b> В историческом итоге учитываются подтверждённые события и прошлые афиши с неизвестным исходом. Будущее в рейтинге городов остаётся отдельно.</li></ul>
+<p>В поле <b>Выборка</b> основная часть охватывает русскоязычные программы. Вся база включает также международную и смежную сцены и классику. Фильтр <b>Проверка</b> показывает изменения доказательств между версиями 5 и 6. В версиях 7 и 8 используется тот же реестр.</p>
+<a class="jump" href="./#events">Посмотреть даты и источники →</a><a class="jump" href="./#methods">Методика →</a></section>
+<section id="acts"><h2>Как посмотреть сумму группы и солиста</h2>
+<ol><li>Откройте <a href="./#artists">рейтинг артистов</a>. В поле <b>Найти имя в рейтинге</b> введите «Фоменко» или «БГ». Такой поиск сохраняет место строки. Верхний фильтр <b>Артист или проект</b> ограничивает сами события и меняет расчёт.</li>
+<li>Нажмите на итог, название или <b>Показать расчёт</b>. Видны исходные имена, число дат каждого и формула. Откройте <b>Совпадения</b>, чтобы увидеть пересекающиеся записи.</li>
+<li>Для сравнения исходных строк выберите <b>Каждое имя отдельно</b>. Чтобы увидеть все жанры одной строкой, выберите <b>Все мероприятия</b>, затем <b>Общий рейтинг</b>.</li></ol>
+<div class="demo"><table><thead><tr><th>Исполнители</th><th>Расчёт</th><th>Итог</th></tr></thead><tbody>
+<tr><td><a href="./#bg">БГ и «Аквариум»</a></td><td>131 + 22 − 20</td><td>133</td></tr>
+<tr><td><a href="./#mak">«Машина времени» и Макаревич</a></td><td>29 + 14</td><td>43</td></tr>
+<tr><td><a href="./#secret">«Секрет», Леонидов и Фоменко</a></td><td>3 + 5 + 3 − 6</td><td>5</td></tr>
+</tbody></table></div>
+<p>У «Секрета» три вечера записаны на все три имени. Получается девять упоминаний, из них шесть повторные. В расчёте остаются три общих вечера и ещё два выступления Леонидова. Отдельная запись на имя музыканта не гарантирует, что на сцене он был один.</p>
+<p>Группа занимает место по числу уникальных событий в текущей выборке. При равенстве выше строка с большим числом городов, затем действует алфавитный порядок. Отдельные сеансы за один день считаются разными событиями. Два независимых исполнителя на одном фестивале получают по выступлению, а город получает одно событие.</p>
+<div class="example">Объединение действует только на вкладке «Рейтинг артистов». Места городов, их карточки, статистика отмен и набор профилей Spotify сохраняют исходный подсчёт.</div>
+<a class="jump" href="./#secret">Открыть расчёт «Секрета» →</a></section>
+<section id="links"><h2>Какие имена объединены</h2>
+<p>Из 377 имён и программ 34 записи входят в 16 объединений. Раскройте нужную строку, чтобы проверить основание и ссылки. В отдельных фильтрах часть имён может иметь ноль дат. Состав и число в рейтинге зависят от периода и формата.</p>
+<div class="groupList"><details><summary>Секрет · Леонидов · Фоменко</summary><p><b>Секрет / Максим Леонидов / Николай Фоменко</b></p><p>В туре «Секрет FM» Леонидов и Фоменко выступали вместе. Одна дата может быть указана сразу у трёх имён. Отдельная запись на имя участника сама по себе не доказывает сольный формат.</p><a href="https://www.secretfm2026.com/" target="_blank" rel="noopener">secretfm2026.com ↗</a></details>
+<details><summary>БГ · Аквариум</summary><p><b>Борис Гребенщиков / Аквариум</b></p><p>Борис Гребенщиков выступал под собственным именем, с БГ+ и «Аквариумом». В обеих строках бывает указан один и тот же концерт.</p><a href="https://www.bg-aquarium.com/ru/group" target="_blank" rel="noopener">bg-aquarium.com ↗</a></details>
+<details><summary>Машина времени · Макаревич</summary><p><b>Машина времени / Андрей Макаревич</b></p><p>Андрей Макаревич входит в состав «Машины времени». Участие в разных программах учитывается по отдельным событиям.</p><a href="https://mashina.ru/group" target="_blank" rel="noopener">mashina.ru ↗</a></details>
+<details><summary>Каста · Влади</summary><p><b>Каста / Влади</b></p><p>Влади входит в «Касту». Упоминание Влади только на афише не подтверждает отдельное выступление. В сумме одна и та же дата группы и участника учитывается один раз.</p><a href="https://www.vokrug.tv/person/show/vladi_kasta_/" target="_blank" rel="noopener">vokrug.tv ↗</a></details>
+<details><summary>Tequilajazzz · Фёдоров</summary><p><b>Tequilajazzz / Евгений Фёдоров</b></p><p>Евгений Фёдоров — лидер Tequilajazzz. Его театральные выступления входят только в соответствующую категорию или в общий рейтинг всех форматов. Упоминание песен Zorge и Optimystica Orchestra не даёт дополнительных концертов.</p><a href="https://www.svoboda.org/a/evgeniy-fedorov-nashi-pesni-o-tom-kak-zreet-vulkan-/32799527.html" target="_blank" rel="noopener">svoboda.org ↗</a></details>
+<details><summary>Сансара · Саша Гагарин</summary><p><b>Сансара / Саша Гагарин / Сансара</b></p><p>Саша Гагарин — лидер «Сансары». Часть программы заявлена его именем. Состав на каждой дате не всегда известен.</p><a href="https://alexandrinsky.ru/afisha-i-bilety/sansara-sasha-gagarin-anton-makarov-iskandeor-violonchel/" target="_blank" rel="noopener">alexandrinsky.ru ↗</a></details>
+<details><summary>Animal ДжаZ · Zero People</summary><p><b>Animal ДжаZ / Zero People</b></p><p>Это два проекта Александра Красовицкого и Александра Заранкина. Zero People — дуэт. Его концерты показаны отдельно в раскрытой строке.</p><a href="https://kluch.media/materials/seans-muzykalnoy-terapii-ot-uchastnikov-gruppy-animal-dzhaz/" target="_blank" rel="noopener">kluch.media ↗</a></details>
+<details><summary>Телевизор · Борзыкин</summary><p><b>Телевизор / Михаил Борзыкин</b></p><p>Михаил Борзыкин — лидер «Телевизора». Его участие в спектаклях не увеличивает концертный итог.</p><a href="https://televizor.band/history" target="_blank" rel="noopener">televizor.band ↗</a></details>
+<details><summary>Louna · Лу Геворкян</summary><p><b>Louna / Лу Геворкян</b></p><p>Лусинэ Геворкян — вокалистка Louna. Акустические выступления под её именем входят в общий итог.</p><a href="https://www.smsticket.cz/vstupenky/45353-lou-gevorkyan-louna-jenemar-passejure-praha-louna" target="_blank" rel="noopener">smsticket.cz ↗</a><a href="https://www.vinegret.cz/687872/v-prage-vystupit-lusine-gevorkian-solistka-gruppy-louna" target="_blank" rel="noopener">vinegret.cz ↗</a></details>
+<details><summary>Слот · Нуки</summary><p><b>Слот / Нуки</b></p><p>Дария Ставрович покинула «Слот» в апреле 2024 года. В базе у группы есть только афиша ноября 2023 года. Она не прибавляет подтверждённых выступлений.</p><a href="https://www.nashe.ru/news/nuki-pokidaet-gruppu-slot%20" target="_blank" rel="noopener">nashe.ru ↗</a></details>
+<details><summary>Стоптайм · Наоко</summary><p><b>Стоптайм / Наоко (Диана Логинова)</b></p><p>Диана Логинова (Наоко) — вокалистка «Стоптайма». В Вильнюсе группу и вокалистку отметили на одном вечере.</p><a href="https://meduza.io/episodes/2026/06/08/presledovanie-i-spasenie-gruppy-stoptaym-stalo-odnoy-iz-glavnyh-istoriy-2025-goda-kak-muzykanty-zhivut-seychas" target="_blank" rel="noopener">meduza.io ↗</a></details>
+<details><summary>Тату · Юлия Волкова</summary><p><b>Тату / Юлия Волкова</b></p><p>В дуэт «Тату» входят Юлия Волкова и Лена Катина. Записи фестивалей под именем Волковой и под названием дуэта относятся к разным датам.</p><a href="https://www.rbc.ru/life/news/6315bfbb9a794733183bf852" target="_blank" rel="noopener">rbc.ru ↗</a></details>
+<details><summary>Потап и Настя · Настя Каменских</summary><p><b>Потап и Настя / Настя Каменских</b></p><p>Настя Каменских — участница дуэта «Потап и Настя». В разных выборках остаются только соответствующие им даты.</p><a href="https://www.delfi.lt/ru/misc/celebrities/potap-i-nastya-kamenskih-vpervye-za-9-let-vystupyat-duetom-na-festivale-laima-rendezvous-jurmala-120257371" target="_blank" rel="noopener">delfi.lt ↗</a></details>
+<details><summary>Океан Эльзы · Вакарчук</summary><p><b>Океан Эльзы / Святослав Вакарчук</b></p><p>Святослав Вакарчук — вокалист «Океана Эльзы». Во Франкфурте 25.10.2025 и Риге 17.10.2025 две записи об одном вечере объединены. По Будве 01.06.2025 приоритет у отметки об отмене на ту же дату, время и площадку. Правило применяется только в сводном рейтинге артистов.</p><a href="https://kse.ua/ua/people/svyatoslav-vakarchuk/" target="_blank" rel="noopener">kse.ua ↗</a><a href="https://nashe.de/ru/events/oe30" target="_blank" rel="noopener">nashe.de ↗</a><a href="https://ticketshop.lt/en/events/105204" target="_blank" rel="noopener">ticketshop.lt ↗</a><a href="https://worldafisha.com/persons/okean-elzy" target="_blank" rel="noopener">worldafisha.com ↗</a></details>
+<details><summary>HammAli &amp; Navai · Navai</summary><p><b>HammAli &amp; Navai / Navai</b></p><p>Navai — участник дуэта. В этой базе сольные даты отмечены отменёнными, у дуэта есть архивная афиша.</p><a href="https://www.rbc.ru/person/6ad0a62511249f4893b68c56" target="_blank" rel="noopener">rbc.ru ↗</a></details>
+<details><summary>Несчастный случай · Кортнев · Нечастый случай</summary><p><b>Несчастный случай / Алексей Кортнев / Нечастый случай</b></p><p>Алексей Кортнев — лидер «Несчастного случая». «Нечастый случай» — его камерный проект с Дмитрием Чувелёвым. В раскрытой строке видно, как распределены события.</p><a href="https://www.kontramarka.de/tour/nechastyy-sluchay/" target="_blank" rel="noopener">kontramarka.de ↗</a><a href="https://t.me/s/nsnfm/35395" target="_blank" rel="noopener">t.me ↗</a></details>
+</div>
+<p>Названия трибьютов не дают дат оригинальной группе. У Дмитрия Спирина есть <a href="https://spirinmusic.com/news/%D0%B4%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9-%D1%81%D0%BF%D0%B8%D1%80%D0%B8%D0%BD-%D1%82%D1%83%D1%80-%D1%82%D0%B0%D1%80%D0%B0%D0%BA%D0%B0%D0%BD%D1%8B-35-%D0%BB%D0%B5%D1%82/">тур с песнями «Тараканов!»</a>, но отдельной строки с гастролями группы нет. ANNA ASTI оставлена отдельно от Artik &amp; Asti. В базе у дуэта только афиша 2023 года, когда <a href="https://newradio.ru/news/kak-seville-popala-v-artik-asti">солистка уже сменилась</a>.</p>
+<a class="jump" href="data/10-artist-links.csv" download>Проверка всех 377 имён · CSV ↓</a></section>
+<section id="risk"><h2>Как оценить отмены и посещаемость</h2>
+<p>В <b>Рейтинге городов → Все показатели</b> видны отмены и доля отмен. Доля равна числу отменённых прошедших дат с 2022 года, делённому на сумму отменённых и подтверждённых прошедших дат за тот же период. Неизвестные исходы в знаменатель не входят.</p>
+<p>У Белграда в стартовой выборке 4 отмены и 90 подтверждённых концертов. Отменено 4 из 94, то есть 4,3%. Откройте карточку города и раздел «Отмены» для проверки причин. Отмена всего тура может отражать общую проблему артиста. Судить по ней о местных продажах рискованно.</p>
+<p>Вкладка «Отмены» охватывает более длинный период, включая даты до 2022 года и уже снятые будущие анонсы. «Посещаемость» показывает только записи, в которых источники сообщают о зрителях. Вместимость зала не даёт фактического числа посетителей.</p>
+<a class="jump" href="./#cancellations">Архив отмен →</a><a class="jump" href="./#attendance">Посещаемость →</a></section>
+<section id="people"><h2>Как сравнивать население</h2>
+<p>Во вкладке <b>Население</b> проверьте год и территорию измерения, затем формулировку вопроса. В разных источниках измеряют родной язык, основной язык или язык дома. Доля жителей по месту рождения приведена отдельно. Эти группы пересекаются.</p>
+<p>Если в нескольких строках встречается один регион, его население нельзя складывать. В разделе <b>Корреляция</b> население каждой сопоставимой территории учтено один раз, а события её городов суммированы. Выберите точку на графике, чтобы увидеть города. Связь между двумя показателями не даёт прогноза продаж.</p>
+<a class="jump" href="./#population">Население →</a><a class="jump" href="./#correlation">Корреляция →</a></section>
+<section id="spotify"><h2>Как читать Spotify и историю гастролей</h2>
+<p>На странице <b>Спрос и Spotify</b> в таблице географии выберите <b>Есть цифра по Линде</b>. Из 129 городов исследования три попали в открытую пятёрку Линды на 17 декабря 2026 года. Нажмите на город для проверки источников.</p>
+<ul><li>Число слушателей за 28 дней относится к указанному городу даже при группировке по регионам или странам. Прочерк означает отсутствие открытого значения.</li>
+<li>В соседних столбцах показано, у скольких артистов сравнения этот город попал в пятёрку. Размеры аудиторий разных профилей складывать нельзя. Десятка гастролёров зафиксирована по исходным именам до объединения.</li>
+<li>В таблице концертов «Сплина», «Мумий Тролля», Земфиры и Дельфина можно снять отметку у любого исполнителя и сравнить города ещё раз. Повторный визит требует промежутка не менее 365 дней между первым и последним концертом.</li></ul>
+<a class="jump" href="spotify.html#territory">География Spotify →</a><a class="jump" href="spotify.html#markets">Повторные визиты →</a></section>
+<section id="files"><h2>Как сохранить результат</h2>
+<p>Кнопка <b>↓ CSV</b> сохраняет текущую таблицу со всеми её строками. В рейтинге городов <b>↓ Прошлые даты</b> и <b>↓ Анонсы</b> выгружают разные списки событий с источниками. В рейтинге артистов выгрузка содержит сумму, составляющие и число исключённых повторов. Поиск по имени ограничивает CSV рейтинга, а кнопка «Даты» следует верхним фильтрам.</p>
+<p>На странице загрузок лежат готовые таблицы для исходных настроек. Файлы CSV записаны в UTF-8. Разделитель — точка с запятой. В архиве для автономного просмотра распакуйте файлы в одну папку. Для перехода к внешним источникам понадобится интернет.</p>
+<a class="jump" href="downloads.html">Все материалы →</a><a class="jump" href="#top">В начало ↑</a></section>
+<footer>Линда · География предположительных гастролей · Версия 8</footer></div></main></body></html>

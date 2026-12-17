@@ -136,7 +136,7 @@ dialog::backdrop{background:#0b2138af}
 @media(max-width:620px){.pubNav .pubInner{gap:16px;font-size:12px}.pubNav .pubInner .wide{display:none}.pubNav .pubInner .narrow{display:inline}}
 @media(max-width:360px){.pubNav .pubInner{gap:10px;font-size:11px}}
 @media print{.pubNav{display:none}}
-</style><!-- Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+@media(max-width:720px){.pubNav .pubInner{gap:13px;font-size:12px}.pubNav .pubInner .wide{display:none}.pubNav .pubInner .narrow{display:inline}}@media(max-width:355px){.pubNav .pubInner{gap:8px;font-size:11px}}</style><!-- Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
@@ -231,7 +231,7 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
  -->
 <link rel="icon" type="image/svg+xml" href="symbol.svg"></head>
-<body><div class="pubNav" role="navigation" aria-label="Исследования Линды"><div class="pubInner"><a href="./"><span class="wide">Рейтинг городов</span><span class="narrow">Города</span></a><a href="spotify.html" aria-current="page"><span class="wide">Спрос и Spotify</span><span class="narrow">Спрос и Spotify</span></a><a href="downloads.html"><span class="wide">Скачать материалы ↓</span><span class="narrow">Скачать ↓</span></a></div></div>
+<body><div class="pubNav" role="navigation" aria-label="Исследования Линды"><div class="pubInner"><a href="./"><span class="wide">Рейтинг городов</span><span class="narrow">Города</span></a><a href="spotify.html" aria-current="page"><span class="wide">Спрос и Spotify</span><span class="narrow">Спрос и Spotify</span></a><a href="guide.html"><span class="wide">Как пользоваться</span><span class="narrow">Гайд</span></a><a href="downloads.html"><span class="wide">Скачать материалы ↓</span><span class="narrow">Скачать ↓</span></a></div></div>
 <header><div class="wrap"><div class="meta"><span>ЛИНДА　 /　 ГЕОГРАФИЯ ГАСТРОЛЕЙ</span><span>Европа　 /　 17 декабря 2026</span></div>
 <h1>Где проверить спрос на концерт Линды</h1>
 <p>Рига и Варшава выделяются по двум признакам. Оба города есть в пятёрке Линды в Spotify. В каждом подтверждено не меньше 70 концертов основной выборки. Франкфурт стоит проверить отдельно, а Белград взять для сравнения.</p>
@@ -245,7 +245,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </section>
 <section id="territory">
 <div class="heading"><h2>Что известно о слушателях по городам</h2><button class="slim" id="geoCSV">Скачать географию CSV ↓</button></div>
-<p class="fine">В открытой пятёрке Линды есть 3 города из 129. Для сравнения я проверил две группы исполнителей. Первая объединяет 16 артистов из рекомендаций Spotify и Apple Music. Во вторую вошли 10 лидеров по числу подтверждённых концертов в основной выборке. «Сплин» входит в обе группы.</p>
+<p class="fine">В открытой пятёрке Линды есть 3 города из 129. Для сравнения я проверил две группы исполнителей. Первая объединяет 16 артистов из рекомендаций Spotify и Apple Music. Во вторую вошли 10 лидеров по числу подтверждённых концертов основной выборки. Для сравнимости эта десятка зафиксирована по исходным именам до объединения групп и солистов. «Сплин» входит в обе группы.</p>
 <div class="flex">
 <select id="geoMode" aria-label="География"><option value="city">Города</option><option value="area">Регионы NUTS 3</option><option value="country">Страны</option></select>
 <select id="geoCountry" aria-label="Страна"></select>
@@ -300,7 +300,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <h3>Источники и пределы сравнения</h3>
 <p class="fine">Срез Spotify от 17.12.2026. Список из восьми артистов от Total до Анжелики Варум взят из блока <a href="https://support.spotify.com/us/artists/article/fans-also-like/" target="_blank" rel="noopener">Fans Also Like</a> в профиле Линды. Ещё восемь имён добавлены из списка <a href="https://music.apple.com/gb/artist/linda/590345314" target="_blank" rel="noopener">Similar Artists в Apple Music</a> после исключения повторов. В десятку по гастролям попали лидеры основного рейтинга подтверждённых концертов. «Сплин» входит и в эту десятку, и в число похожих артистов. На каждое имя взят один профиль. Например, у Бориса Гребенщикова выбран сольный профиль, без объединения с «Аквариумом». Рекомендации платформ могут меняться. Доли посчитаны от мировой месячной аудитории каждого артиста. В неё входят как люди, которые <a href="https://support.spotify.com/us/artists/article/audience-segments-on-spotify/" target="_blank" rel="noopener">сами выбирали музыку, так и слушатели автоматических подборок</a>.</p>
 <p class="fine">Публичная пятёрка описывает географию одного профиля за 28 дней. Совпадение географии нескольких артистов ничего не говорит о пересечении их аудиторий. Считаем только явно названные города, без распределения по соседним территориям. Для 108 городов из основной выборки доступна привязка к 101 территории <a href="https://ec.europa.eu/eurostat/databrowser/view/cens_21cob_r3/default/table?lang=en" target="_blank" rel="noopener">Eurostat NUTS 3</a>. Для остальных сохранены город и страна. Цифры не показывают адрес, язык слушателя или готовность прийти на концерт.</p>
-<p class="fine">События взяты из шестой версии исследования «Линда, география предположительных гастролей». В версии 7 сохранена та же база за период с 01.01.2022 по 15.12.2026 включительно. В 129 городах и территориях учтено 1 648 подтверждённых концертов основной выборки, в том числе локальные фестивали. Территории сохранены в границах прежнего рейтинга. В столбце отмен показан тот же период. Один концерт с участием нескольких артистов учитывается в общем числе один раз.</p>
+<p class="fine">События взяты из шестой версии исследования «Линда, география предположительных гастролей». В версии 8 сохранена та же база за период с 01.01.2022 по 15.12.2026 включительно. В 129 городах и территориях учтено 1 648 подтверждённых концертов основной выборки, в том числе локальные фестивали. Территории сохранены в границах прежнего рейтинга. В столбце отмен показан тот же период. Один концерт с участием нескольких артистов учитывается в общем числе один раз.</p>
 <p class="fine">У четырёх исполнителей найден 121 концерт в 53 городах. Из них 73 у «Сплина». Можно снять отметку у группы и посмотреть, где выступали остальные. Колонка «Концерты четвёрки» в географии Spotify охватывает Земфиру, Дельфина, «Сплин» и «Мумий Тролль» и не зависит от отбора в таблице гастролей. Каждое событие учтено один раз. В карточке города указана первая ссылка на подтверждение из базы, в том числе на сет-лист, если он служит источником. Гастрольная история помогает отбирать города для проверки. Покупку билетов на Линду она не подтверждает.</p>
 <p class="fine">Первый список из восьми городов — рабочее предложение. В нём три города из профиля Линды, лидеры общего рейтинга и города с повторными визитами или полным составом четвёрки. Лимасол оставлен для сравнения во всей таблице. Дополнительный тест там не предполагается.</p>
 </section>

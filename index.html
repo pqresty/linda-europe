@@ -151,6 +151,48 @@ details.more>summary{font-size:16px;font-weight:750;color:#195e95;margin-bottom:
  #view .arts tr>:nth-child(2){min-width:135px;max-width:155px}.arts .place{font-size:14px}#view .arts td,#view .arts th{padding:9px 6px}
  .years7 .place{font-size:16px}#view .byYear .rankn{padding-top:6px}
 }
+.planHint{color:#365875;font-size:13px;margin:0 0 12px;line-height:1.55}
+#view .yearBar{margin-bottom:6px}
+#view .rankings th.plan{background:#d2ede8;color:#045950;line-height:1.13}
+#view .rankings th.plan span{display:block;font-size:10px;font-weight:650;margin-bottom:2px}
+#view .rankings td.plan{background:#f1faf9}
+#view .rankings td.plan button{display:inline-block;border:0;background:#d2eee6;color:#075b50;border-radius:5px;font-weight:800;font-size:14px;min-width:40px;padding:7px 4px;line-height:1.4}
+#view .rankings td.plan button:hover{background:#0d7069;color:white}
+#view .rankings td.plan span{color:#577571}
+#view .rankings th.plan .active{color:#004e43;text-decoration:underline}
+#view .rankings .plan{border-left:1px solid #cfe4df}
+#view .arts .hasFamily>td:nth-child(2){background:#f0f8fc}
+.arts button.familyTitle{display:block;max-width:230px;white-space:normal;line-height:1.35;font-size:15px}
+.arts .familyShow{color:#08665d;font-size:12px;padding:4px 0;font-weight:720;display:flex;align-items:center;gap:5px;line-height:1.25;text-align:left}
+.arts .familyShow:before{content:'＋';font-size:15px}
+.arts .familyShow[aria-expanded=true]:before{content:'−'}
+.arts .sum8{min-width:42px;padding:6px;border-radius:5px;background:#d6f1e9;color:#02534e;font-weight:800}
+.arts .sum8:hover,.arts .sum8[aria-expanded=true]{background:#106a64;color:white}
+#view .arts tr.subfamily>td:first-child{padding:0;text-align:left;white-space:normal;background:#f0f8fc;color:#163552}
+.family8{position:sticky;left:0;padding:16px 28px 20px;width:min(820px,87vw);font-size:14px;line-height:1.5}
+.family8 h4{margin:0 0 4px;font-size:15px}.family8 .formula8{font-size:20px;font-weight:800;letter-spacing:-.02em;color:#006054}
+.parts8{margin:10px 0}.part8{display:grid;grid-template-columns:1fr 54px 1.15fr;align-items:center;gap:12px;min-height:36px;border-top:1px solid #d6e5ec;padding:4px 0}
+.part8 b{text-align:right;font-size:16px}.part8 .place,.family8 p .place{display:inline;font-size:14px}
+.family8 details{margin:11px 0;color:#155a76}.family8 summary{font-weight:770}.family8 p{font-size:13px;margin:6px 0}
+.family8 .refs{margin-top:10px}.family8 p .place{display:inline!important}
+#view .artistBar .pick{max-width:230px}
+.export{flex-wrap:wrap}
+@media(max-width:740px){
+ #view .rankings td.plan button{padding:5px 0;width:100%;min-width:0;font-size:13px}
+ #view .rankings .yrCell{align-self:center}
+ #view .rankings th.plan{line-height:1.05;padding-block:2px}
+ #view .rankings th.plan span{font-size:9px}
+ #view .rankings td.plan{padding-inline:1px}
+ #view .rankings td.plan span{padding:5px 0}
+ #view .yearBar .thin{font-size:12px}
+ #summary{flex-wrap:wrap}#summary .export{display:flex;gap:5px;flex-wrap:wrap}
+ .family8{padding:12px 14px;width:89vw}.part8{grid-template-columns:1fr 35px;gap:3px}
+ .part8 small{grid-column:1/-1}.arts .familyTitle{font-size:13px!important}
+ #view .artistBar .pick{max-width:100%}.arts .familyShow{font-size:11px}
+}
+#view,#summary{scroll-margin-top:70px}
+@media(min-width:741px){.export .btn{white-space:nowrap}#summary>.export{flex:0 0 auto}}
+@media(min-width:741px) and (max-width:980px){#summary{flex-wrap:wrap}}
 
 .pubNav{background:#0b1f35;color:#cedff1;margin:0;border-bottom:1px solid #ffffff24;font:650 13px/1.3 Manrope,Arial,sans-serif}
 .pubNav .pubInner{margin:auto;display:flex;align-items:stretch;max-width:1450px;width:94%;gap:26px}
@@ -163,7 +205,7 @@ details.more>summary{font-size:16px;font-weight:750;color:#195e95;margin-bottom:
 @media(max-width:620px){.pubNav .pubInner{gap:16px;font-size:12px}.pubNav .pubInner .wide{display:none}.pubNav .pubInner .narrow{display:inline}}
 @media(max-width:360px){.pubNav .pubInner{gap:10px;font-size:11px}}
 @media print{.pubNav{display:none}}
-</style><!-- Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+@media(max-width:720px){.pubNav .pubInner{gap:13px;font-size:12px}.pubNav .pubInner .wide{display:none}.pubNav .pubInner .narrow{display:inline}}@media(max-width:355px){.pubNav .pubInner{gap:8px;font-size:11px}}</style><!-- Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
@@ -258,7 +300,7 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
  -->
 <link rel="icon" type="image/svg+xml" href="symbol.svg"></head>
-<body><div class="pubNav" role="navigation" aria-label="Исследования Линды"><div class="pubInner"><a href="./" aria-current="page"><span class="wide">Рейтинг городов</span><span class="narrow">Города</span></a><a href="spotify.html"><span class="wide">Спрос и Spotify</span><span class="narrow">Спрос и Spotify</span></a><a href="downloads.html"><span class="wide">Скачать материалы ↓</span><span class="narrow">Скачать ↓</span></a></div></div><header><svg id="wave" viewBox="0 0 1440 190" preserveAspectRatio="none" aria-hidden="true"></svg><div class="wrap"><div class="title"><div><span class="dot"></span><span id="datespan">Европа &nbsp; / &nbsp; 2022 — 2027 &nbsp; / &nbsp; 16.12.2026 &nbsp; / &nbsp; Версия 7</span></div><h1>Линда, география предположительных гастролей</h1><p id="subtitle"></p></div><div id="yr" aria-label="События выборки по годам"></div></div></header>
+<body><div class="pubNav" role="navigation" aria-label="Исследования Линды"><div class="pubInner"><a href="./" aria-current="page"><span class="wide">Рейтинг городов</span><span class="narrow">Города</span></a><a href="spotify.html"><span class="wide">Спрос и Spotify</span><span class="narrow">Спрос и Spotify</span></a><a href="guide.html"><span class="wide">Как пользоваться</span><span class="narrow">Гайд</span></a><a href="downloads.html"><span class="wide">Скачать материалы ↓</span><span class="narrow">Скачать ↓</span></a></div></div><header><svg id="wave" viewBox="0 0 1440 190" preserveAspectRatio="none" aria-hidden="true"></svg><div class="wrap"><div class="title"><div><span class="dot"></span><span id="datespan">Европа &nbsp; / &nbsp; 2022 — 2027 &nbsp; / &nbsp; 16.12.2026 &nbsp; / &nbsp; Версия 8</span></div><h1>Линда, география предположительных гастролей</h1><p id="subtitle"></p></div><div id="yr" aria-label="События выборки по годам"></div></div></header>
 <nav><div class="wrap" id="nav"></div></nav>
 <main class="wrap">
 <div id="filters">
@@ -297,7 +339,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <label id="matchWrap"><input id="match" type="checkbox">Только отмены у артистов, выступавших в Европе по данным базы</label>
 <label id="causeWrap">Причины отмен<select id="cause"></select></label>
 </div></div>
-<div id="summary"><div><h2 id="heading"></h2><p id="desc"></p></div><div class="export"><button id="dl" class="btn summaryBtn">↓ CSV</button><button id="dates" class="btn summaryBtn">↓ Даты</button></div></div>
+<div id="summary"><div><h2 id="heading"></h2><p id="desc"></p></div><div class="export"><button id="dl" class="btn summaryBtn">↓ CSV</button><button id="plansDownload" hidden class="btn summaryBtn">↓ Анонсы</button><button id="dates" class="btn summaryBtn">↓ Даты</button></div></div>
 <div id="view"></div>
 <footer>Срез на 16 декабря 2026 года. В архив попала только часть рынка. Внешние ссылки открываются при подключении к интернету.</footer></main>
 <dialog id="drawer" aria-labelledby="dtitle"><div class="dhead flex"><div><h2 id="dtitle"></h2><p id="dsub"></p></div><button id="close" aria-label="Закрыть">×</button></div><div id="details" class="inner"></div></dialog>
@@ -448,15 +490,106 @@ function selectMenu(){
 }
 $('artist').innerHTML=opt('Все артисты','')+menuHTML()+groupOption('Несколько категорий · все форматы',catalogue.filter(r=>r.order.length>1).map(r=>opt(r.a)).join(''))+groupOption('Группы и солисты · совместный отбор',Object.keys(projects).map(a=>opt(a)).join(''));
 $('omit').innerHTML=opt('Никого','')+menuHTML(true);
+for(const y of [2027,2026])$('sort').insertAdjacentHTML('beforeend',opt('По анонсам '+y,'p'+y));
 for(const y of years)$('sort').insertAdjacentHTML('beforeend',opt('По числу событий за '+y,'y'+y));
+const cityCompare=()=>tab===0&&when!=='future';
+const show26=()=>cityCompare()&&when==='all'&&(!period||period==='2026');
+const liveYears=()=>enabledYears().filter(y=>!cityCompare()||y!==2027);
+const cityLabel=()=>cityCompare()?'Прошлое':'Анонсы';
+const planYears=()=>!cityCompare()?[]:show26()?[2026,2027]:[2027];
+function planHead(th){
+ return planYears().map(y=>th('p'+y,'<span>Анонсы</span>'+y).replace('<th>','<th class="yrCell plan">')).join('')
+}
+function planCells(r){
+ return planYears().map(y=>{
+  const n=r['p'+y];
+  return '<td class="yrCell plan" data-plan-year="'+y+'">'+(n?'<button data-yearplan="'+y+'" data-place="'+r.k+'" aria-label="'+esc(r.name)+' · Анонсы '+y+' · '+n+'">'+n+'</button>':'<span>0</span>')+'</td>'
+ }).join('')
+}
+const plansVisible=()=>current.flatMap(r=>r.plan);
+const planHint=()=>cityCompare()?'Анонсы стоят отдельно. Нажмите на число в цветном столбце, чтобы открыть даты. '+(period?'Анонсы 2027 показаны за весь год. ':'')+'При сортировке по прошлому города без таких дат идут в конце без места.':'Только будущие даты. Итог включает анонсы за выбранный период.';
+
 function yearSort(){
- const ys=enabledYears();
+ const ys=liveYears();
+ for(const o of $('sort').options)if(o.value.startsWith('p'))o.disabled=!planYears().includes(+o.value.slice(1));
+ if(val('sort').startsWith('p')&&$('sort').selectedOptions[0].disabled)$('sort').value='n';
  for(const o of $('sort').options)if(o.value.startsWith('y'))o.disabled=!ys.includes(+o.value.slice(1));
  if(val('sort').startsWith('y')&&$('sort').selectedOptions[0].disabled)$('sort').value='n'
 }
 function segments(items,key,active,aria){
  return '<div class="seg switch7" role="group" aria-label="'+aria+'">'+items.map(([v,t])=>'<button data-'+key+'="'+v+'" aria-pressed="'+(v===active)+'" class="'+(v===active?'on':'')+'">'+t+'</button>').join('')+'</div>'
 }
+const families=[{"label": "Секрет · Леонидов · Фоменко", "members": ["Секрет", "Максим Леонидов", "Николай Фоменко"], "urls": ["https://www.secretfm2026.com/"], "why": "В туре «Секрет FM» Леонидов и Фоменко выступали вместе. Одна дата может быть указана сразу у трёх имён. Отдельная запись на имя участника сама по себе не доказывает сольный формат.", "keywords": "Секрет FM"}, {"label": "БГ · Аквариум", "members": ["Борис Гребенщиков", "Аквариум"], "urls": ["https://www.bg-aquarium.com/ru/group"], "why": "Борис Гребенщиков выступал под собственным именем, с БГ+ и «Аквариумом». В обеих строках бывает указан один и тот же концерт.", "keywords": "БГ+ BG+ BG Aquarium"}, {"label": "Машина времени · Макаревич", "members": ["Машина времени", "Андрей Макаревич"], "urls": ["https://mashina.ru/group"], "why": "Андрей Макаревич входит в состав «Машины времени». Участие в разных программах учитывается по отдельным событиям.", "keywords": ""}, {"label": "Каста · Влади", "members": ["Каста", "Влади"], "urls": ["https://www.vokrug.tv/person/show/vladi_kasta_/"], "why": "Влади входит в «Касту». Упоминание Влади только на афише не подтверждает отдельное выступление. В сумме одна и та же дата группы и участника учитывается один раз.", "keywords": ""}, {"label": "Tequilajazzz · Фёдоров", "members": ["Tequilajazzz", "Евгений Фёдоров"], "urls": ["https://www.svoboda.org/a/evgeniy-fedorov-nashi-pesni-o-tom-kak-zreet-vulkan-/32799527.html"], "why": "Евгений Фёдоров — лидер Tequilajazzz. Его театральные выступления входят только в соответствующую категорию или в общий рейтинг всех форматов. Упоминание песен Zorge и Optimystica Orchestra не даёт дополнительных концертов.", "keywords": "Zorge Optimystica Orchestra Текиладжаз Зорге Зорги"}, {"label": "Сансара · Саша Гагарин", "members": ["Сансара", "Саша Гагарин / Сансара"], "urls": ["https://alexandrinsky.ru/afisha-i-bilety/sansara-sasha-gagarin-anton-makarov-iskandeor-violonchel/"], "why": "Саша Гагарин — лидер «Сансары». Часть программы заявлена его именем. Состав на каждой дате не всегда известен.", "keywords": "Александр Гагарин"}, {"label": "Animal ДжаZ · Zero People", "members": ["Animal ДжаZ", "Zero People"], "urls": ["https://kluch.media/materials/seans-muzykalnoy-terapii-ot-uchastnikov-gruppy-animal-dzhaz/"], "why": "Это два проекта Александра Красовицкого и Александра Заранкина. Zero People — дуэт. Его концерты показаны отдельно в раскрытой строке.", "keywords": "Александр Красовицкий Александр Заранкин Animal Jazz"}, {"label": "Телевизор · Борзыкин", "members": ["Телевизор", "Михаил Борзыкин"], "urls": ["https://televizor.band/history"], "why": "Михаил Борзыкин — лидер «Телевизора». Его участие в спектаклях не увеличивает концертный итог.", "keywords": ""}, {"label": "Louna · Лу Геворкян", "members": ["Louna", "Лу Геворкян"], "urls": ["https://www.smsticket.cz/vstupenky/45353-lou-gevorkyan-louna-jenemar-passejure-praha-louna", "https://www.vinegret.cz/687872/v-prage-vystupit-lusine-gevorkian-solistka-gruppy-louna"], "why": "Лусинэ Геворкян — вокалистка Louna. Акустические выступления под её именем входят в общий итог.", "keywords": "Лусинэ Геворкян Лусине"}, {"label": "Слот · Нуки", "members": ["Слот", "Нуки"], "urls": ["https://www.nashe.ru/news/nuki-pokidaet-gruppu-slot%20"], "why": "Дария Ставрович покинула «Слот» в апреле 2024 года. В базе у группы есть только афиша ноября 2023 года. Она не прибавляет подтверждённых выступлений.", "keywords": "Дария Ставрович НУКИ"}, {"label": "Стоптайм · Наоко", "members": ["Стоптайм", "Наоко (Диана Логинова)"], "urls": ["https://meduza.io/episodes/2026/06/08/presledovanie-i-spasenie-gruppy-stoptaym-stalo-odnoy-iz-glavnyh-istoriy-2025-goda-kak-muzykanty-zhivut-seychas"], "why": "Диана Логинова (Наоко) — вокалистка «Стоптайма». В Вильнюсе группу и вокалистку отметили на одном вечере.", "keywords": "Stoptime"}, {"label": "Тату · Юлия Волкова", "members": ["Тату", "Юлия Волкова"], "urls": ["https://www.rbc.ru/life/news/6315bfbb9a794733183bf852"], "why": "В дуэт «Тату» входят Юлия Волкова и Лена Катина. Записи фестивалей под именем Волковой и под названием дуэта относятся к разным датам.", "keywords": "t.A.T.u. tату"}, {"label": "Потап и Настя · Настя Каменских", "members": ["Потап и Настя", "Настя Каменских"], "urls": ["https://www.delfi.lt/ru/misc/celebrities/potap-i-nastya-kamenskih-vpervye-za-9-let-vystupyat-duetom-na-festivale-laima-rendezvous-jurmala-120257371"], "why": "Настя Каменских — участница дуэта «Потап и Настя». В разных выборках остаются только соответствующие им даты.", "keywords": "NK"}, {"label": "Океан Эльзы · Вакарчук", "members": ["Океан Эльзы", "Святослав Вакарчук"], "urls": ["https://kse.ua/ua/people/svyatoslav-vakarchuk/", "https://nashe.de/ru/events/oe30", "https://ticketshop.lt/en/events/105204", "https://worldafisha.com/persons/okean-elzy"], "why": "Святослав Вакарчук — вокалист «Океана Эльзы». Во Франкфурте 25.10.2025 и Риге 17.10.2025 две записи об одном вечере объединены. По Будве 01.06.2025 приоритет у отметки об отмене на ту же дату, время и площадку. Правило применяется только в сводном рейтинге артистов.", "keywords": "Океан Ельзи Okean Elzy"}, {"label": "HammAli & Navai · Navai", "members": ["HammAli & Navai", "Navai"], "urls": ["https://www.rbc.ru/person/6ad0a62511249f4893b68c56"], "why": "Navai — участник дуэта. В этой базе сольные даты отмечены отменёнными, у дуэта есть архивная афиша.", "keywords": "Наваи"}, {"label": "Несчастный случай · Кортнев · Нечастый случай", "members": ["Несчастный случай", "Алексей Кортнев", "Нечастый случай"], "urls": ["https://www.kontramarka.de/tour/nechastyy-sluchay/", "https://t.me/s/nsnfm/35395"], "why": "Алексей Кортнев — лидер «Несчастного случая». «Нечастый случай» — его камерный проект с Дмитрием Чувелёвым. В раскрытой строке видно, как распределены события.", "keywords": ""}];
+const kin=new Map(families.flatMap(g=>g.members.map(name=>[name,g])));
+const familySearch=new Map(combined.map(a=>[a,Object.keys(projects).filter(t=>t!==trio&&projects[t].includes(a)).join(' ')]));
+let combine=true;
+const originals=new WeakMap();
+E.forEach((v,j)=>originals.set(v,'e'+j));
+X.forEach((v,j)=>originals.set(v,'x'+j));
+function subsetRows(rows,cat){
+ const unique=new Map();
+ for(const r of rows){
+  const g=kin.get(r.a);
+  if(!combine||!g){
+   unique.set('s|'+r.c+'|'+r.a,r);continue
+  }
+  const key='g|'+r.c+'|'+g.label;
+  if(!unique.has(key))unique.set(key,{a:g.label,c:r.c,g,parts:[],list:[],x:[]});
+  unique.get(key).parts.push(r)
+ }
+ const output=[];
+ for(const r of unique.values()){
+  if(!r.g){output.push(r);continue}
+  const picked=new Map(),parts=r.g.members.map(name=>r.parts.find(p=>p.a===name)||{a:name,c:r.c,list:[],x:[],cc:[]});
+  for(const part of parts)for(const e of [...part.list,...part.x]){
+    const oe=r.g.members.includes('Святослав Вакарчук');
+    const special=oe&&['2025-10-25|frankfurt','2025-10-17|riga','2025-06-01|budva'].includes(e.d+'|'+e.k);
+    if(special&&e.k==='budva'&&e.s==='past'&&keepArtist('Океан Эльзы'))continue;
+    const id=special?e.k+e.d:originals.get(e.root||e);
+    if(!picked.has(id))picked.set(id,{event:e,acts:[]});
+    const v=picked.get(id);
+    v.acts.push(part.a);
+    if(e.s==='ok'&&v.event.s==='past')v.event=e
+  }
+  const all=[...picked.values()];
+  if(!all.length)continue;
+  r.parts=parts;
+  r.list=all.map(t=>t.event).filter(i=>i.s!=='cancel');
+  r.x=all.map(t=>t.event).filter(i=>i.s==='cancel');
+  r.cross=all.filter(t=>t.event.s!=='cancel'&&t.acts.length>1);
+  r.raw=parts.reduce((s,n)=>s+n.list.length,0);
+  r.less=r.raw-r.list.length;
+  r.cc=[...groups(r.list)].sort((a,b)=>b[1].length-a[1].length||sortRU(C[a[0]].name,C[b[0]].name));
+  r.cats=catsOf(r.list.length?r.list:r.x).map(catName).join(' · ');
+  output.push(r)
+ }
+ return output
+}
+const compactBreakdown=r=>r.g?r.parts.map(p=>p.a+' · '+p.list.length).join(' | '):'';
+function familyPanel(r){
+ const {g,parts,cross}=r;
+ const tally=parts.map(p=>p.list.length).join(' + ')+(r.less?' − '+r.less:'')+' = '+r.list.length;
+ const detail=parts.map(p=>'<div class="part8">'+(p.list.length||p.x.length?artistName(p):'<span>'+esc(p.a)+'</span>')+'<b>'+p.list.length+'</b><small>'+[p.list.length&&p.cc.length+' гор.',byStatus(p.list,'ok')&&byStatus(p.list,'ok')+' подтв.',byStatus(p.list,'past')&&byStatus(p.list,'past')+' архив',byStatus(p.list,'future')&&byStatus(p.list,'future')+' анонс.',p.x.length&&p.x.length+' отм.',!p.list.length&&!p.x.length&&'нет в отборе'].filter(Boolean).join(' · ')+'</small></div>').join('');
+ const matches=cross.length?'<details><summary>Совпадения · '+cross.length+'</summary>'+cross.slice().sort((a,b)=>desc(a.event,b.event)).map(({event:e,acts})=>'<p>'+button(e.k)+' · '+fmt(e.d)+' · '+esc(acts.join(' / '))+' · '+url(e.links[0],'Источник')+'</p>').join('')+'</details>':'';
+ return '<div class="family8"><h4>Как получился итог</h4><div class="formula8">'+tally+'</div><div class="parts8">'+detail+'</div><p>Числа рядом с именами могут пересекаться. В итог каждая дата выступления входит один раз, отдельные сеансы считаются отдельно. Отмены в сумму не входят.</p>'+matches+'<p>'+esc(g.why)+'</p>'+refs(g.urls)+'</div>'
+}
+function familyButton(r,id){
+ return '<button class="place familyTitle" data-expand="'+id+'" aria-controls="extra'+id+'" aria-expanded="false">'+esc(r.a)+'</button><button class="familyShow" data-expand="'+id+'" aria-expanded="false">Показать расчёт</button>'
+}
+function groupSearch(r){
+ const names=r.g?r.g.members:[r.a];
+ return norm([r.a,...names,r.g?.keywords||'',...names.map(n=>familySearch.get(n)||'')].join(' '))
+}
+function foldFamily(id,show){
+ const el=$('extra'+id);
+ if(!el)return;
+ el.hidden=!show;
+ for(const b of document.querySelectorAll('[data-expand="'+id+'"]')){
+  b.setAttribute('aria-expanded',String(show));
+  if(b.classList.contains('familyShow'))b.textContent=show?'Скрыть расчёт':'Показать расчёт'
+ }
+}
+
 function artistRows(list,byCat=false){
  const bag=new Map();
  for(const i of list)for(const a of new Set(i.a)){
@@ -485,22 +618,26 @@ function yearmenu(){
 function groups(list){
  const map=new Map();for(let i of list){if(!map.has(i.k))map.set(i.k,[]);map.get(i.k).push(i)}return map
 }
-function asBilled(i){return {...i,a:i.billed,billed:[],s:'past',gain:0,proof:[],num:'',note:'Само мероприятие подтверждено. Для выбранного участника есть только афиша.'}}
+function asBilled(i){return {...i,root:i,a:i.billed,billed:[],s:'past',gain:0,proof:[],num:'',note:'Само мероприятие подтверждено. Для выбранного участника есть только афиша.'}}
 function assemble(){
  period=val('year');yearSort();span=period?1:5;if(when=='future'&&['score','rate','last','cover'].includes(val('sort')))$('sort').value='n';
  const eligible=i=>byScope(i)&&byKind(i)&&byAct(i)&&byDate(i);
  const market=E.map(i=>!byAct(i)&&i.billed?.some(keepArtist)?asBilled(i):i).filter(eligible);
- const selectedProof=market.filter(i=>timeGroup(i)&&byProof(i));
+ const selectedProof=market.filter(i=>(!cityCompare()||i.s!=='future')&&timeGroup(i)&&byProof(i));
+ const plans=groups(cityCompare()?E.filter(i=>i.s==='future'&&(i.d.startsWith('2027')||show26()&&i.d.startsWith('2026'))&&byScope(i)&&byKind(i)&&byAct(i)):[]);
  globalX=X.filter(i=>eligible(i)&&(tab==2||i.d>='2022')&&(!tick('match')||i.a.some(a=>known.has(a)))&&(!val('cause')||i.kind==val('cause')));
  ev=selectedProof.filter(i=>byGeo(i.k));xx=globalX.filter(i=>byGeo(i.k));
  let om=groups(market.filter(i=>i.s=='ok'&&byProof(i))),pm=groups(market.filter(i=>i.s=='past')),xm=groups(globalX),gm=groups(selectedProof);
- base=uniq([...gm.keys(),...xm.keys()]).map(k=>{
- const m=C[k],list=gm.get(k)||[],can=xm.get(k)||[],n=list.length,o=byStatus(list,'ok'),p=byStatus(list,'past'),f=byStatus(list,'future'),a=uniq(list.flatMap(i=>i.a).filter(keepArtist)).length,x=can.length,xe=can.filter(i=>i.d<'2026-12-16'&&i.d>='2022').length,held=(om.get(k)||[]).length,rate=xe+held?xe/(held+xe):null;
- return {...Object.fromEntries(years.map(y=>['y'+y,yearly(list,y)])),k,name:m.name,co:m.co,list,can,n,o,p,f,a,x,xe,held,rate,open:(pm.get(k)||[]).length,cover:held+(pm.get(k)||[]).length?held/(held+(pm.get(k)||[]).length):null,score:held*(1-(rate||0)),lang:m.lang?.[1],birth:origin(m),last:list.filter(i=>i.d>='2025-12-16'&&i.d<'2026-12-16').length}
+ base=uniq([...gm.keys(),...xm.keys(),...plans.keys()]).map(k=>{
+ const m=C[k],plan=plans.get(k)||[],list=gm.get(k)||[],can=xm.get(k)||[],n=list.length,o=byStatus(list,'ok'),p=byStatus(list,'past'),f=byStatus(list,'future'),a=uniq(list.flatMap(i=>i.a).filter(keepArtist)).length,x=can.length,xe=can.filter(i=>i.d<'2026-12-16'&&i.d>='2022').length,held=(om.get(k)||[]).length,rate=xe+held?xe/(held+xe):null;
+ return {...Object.fromEntries(years.map(y=>['y'+y,yearly(list,y)])),k,plan,p2027:yearly(plan,2027),p2026:yearly(plan,2026),name:m.name,co:m.co,list,can,n,o,p,f,a,x,xe,held,rate,open:(pm.get(k)||[]).length,cover:held+(pm.get(k)||[]).length?held/(held+(pm.get(k)||[]).length):null,score:held*(1-(rate||0)),lang:m.lang?.[1],birth:origin(m),last:list.filter(i=>i.d>='2025-12-16'&&i.d<'2026-12-16').length}
  });
  const field=val('sort'),by=(a,b)=>field=='name'?sortRU(a.name,b.name):((b[field]??-1)-(a[field]??-1))||b.n-a.n||b.o-a.o||b.a-a.a||sortRU(a.name,b.name);
- globalRows=base.filter(r=>r.n||r.x&&['x','rate'].includes(field)).sort(by);
- globalRows.forEach((r,j)=>r.pos=j+1);current=globalRows.filter(r=>byGeo(r.k));allEvents=E.concat(X);
+ const sorted=base.filter(r=>r.n||r.x&&['x','rate'].includes(field)).sort(by);
+ const extra=base.filter(r=>r.plan.length&&!sorted.includes(r));
+ const planSort=field==='p2027'||field==='p2026';
+ globalRows=planSort?[...sorted,...extra].sort((a,b)=>b[field]-a[field]||sortRU(a.name,b.name)):sorted.concat(extra.sort((a,b)=>b.p2027-a.p2027||sortRU(a.name,b.name)));
+ globalRows.forEach((r,j)=>r.pos=planSort?!r[field]?'':j+1:j<sorted.length?j+1:'');current=globalRows.filter(r=>byGeo(r.k));allEvents=E.concat(X);
 }
 function empty(){return '<div class="box empty"><h3>По этим условиям событий нет</h3><p class="thin">Проверьте год, выборку, вид программы и статус. Отсутствие записи не исключает выступления.</p><button class="btn" data-reset>К исходному рейтингу</button></div>'}
 function eventRows(list){
@@ -515,23 +652,26 @@ function yearRanking(sy,th,ys,out,max){
  const detail=(s,t)=>sy===s?'':th(s,t);
  const body=current.map(r=>{
   const l=C[r.k].lang;
-  return '<tr data-city="'+r.k+'"><td class="rankn">'+r.pos+'</td><td class="left">'+button(r.k)+'<small>'+esc(r.co)+'</small></td><td><div class="band"><span><i style="width:'+100*r.n/max+'%"></i></span><strong>'+num(r.n)+'</strong></div></td>'+yearCols(r.list,ys,maxY)+extraValue(r)+(out?'':'<td>'+num(r.o/span,1)+'</td>')+(sy=='a'?'':'<td>'+num(r.a)+'</td>')+(sy=='x'?'':'<td class="'+(r.x?'warn':'muted')+'">'+r.x+'</td>')+(sy=='rate'?'':'<td>'+pct(r.rate)+'</td>')+(sy=='lang'?'':'<td title="'+esc(shortArea(l))+'">'+share(r.lang)+(l?.[0]?'<small>'+num(l[0])+' чел.</small>':'')+'</td>')+'<td>›</td></tr>'
+  return '<tr data-city="'+r.k+'"><td class="rankn">'+r.pos+'</td><td class="left">'+button(r.k)+'<small>'+esc(r.co)+'</small></td><td><div class="band"><span><i style="width:'+100*r.n/max+'%"></i></span><strong>'+num(r.n)+'</strong></div></td>'+yearCols(r.list,ys,maxY)+planCells(r)+extraValue(r)+(out?'':'<td>'+num(r.o/span,1)+'</td>')+(sy=='a'?'':'<td>'+num(r.a)+'</td>')+(sy=='x'?'':'<td class="'+(r.x?'warn':'muted')+'">'+r.x+'</td>')+(sy=='rate'?'':'<td>'+pct(r.rate)+'</td>')+(sy=='lang'?'':'<td title="'+esc(shortArea(l))+'">'+share(r.lang)+(l?.[0]?'<small>'+num(l[0])+' чел.</small>':'')+'</td>')+'<td>›</td></tr>'
  }).join('');
- return '<div class="box scroll byYear"><table style="--years:'+ys.length+'" class="rankings years7"><thead><tr><th>№</th><th class="left"><button data-sort="name">Город</button></th>'+th('n','Всего')+head+extra+(out?'':'<th>Подтв.<br>в год</th>')+detail('a','Артисты')+detail('x','Отмены')+detail('rate','Доля<br>отмен')+detail('lang','Русский язык')+'<th></th></tr></thead><tbody>'+body+'</tbody></table></div><p class="hints">За 2026 год прошедшие события учтены по 15 декабря. Будущие даты начинаются с 16 декабря. Ноль означает, что в базе нет подходящих событий. Отмены не входят в итог.'+(out?'':' Среднее число подтверждённых рассчитано за '+(period?'выбранный период.':'пять лет, включая неполный 2026 год.'))+'</p>'
+ return '<div class="box scroll byYear"><table style="--years:'+(ys.length+planYears().length)+'" class="rankings years7"><thead><tr><th>№</th><th class="left"><button data-sort="name">Город</button></th>'+th('n',cityLabel())+head+planHead(th)+extra+(out?'':'<th>Подтв.<br>в год</th>')+detail('a','Артисты')+detail('x','Отмены')+detail('rate','Доля<br>отмен')+detail('lang','Русский язык')+'<th></th></tr></thead><tbody>'+body+'</tbody></table></div><p class="hints">За 2026 год прошедшие события учтены по 15 декабря. Будущие даты начинаются с 16 декабря. Ноль означает, что в базе нет подходящих событий. Отмены не входят в итог.'+(out?'':' Среднее число подтверждённых рассчитано за '+(period?'выбранный период.':'пять лет, включая неполный 2026 год.'))+'</p>'
 }
 function ranking(){
- const ys=enabledYears();
+ const ys=liveYears();
  const n=byStatus(ev,'ok'),ads=byStatus(ev,'past'),future=byStatus(ev,'future'),sy=val('sort'),th=(s,t)=>'<th><button data-sort="'+s+'" class="'+(sy==s?'active':'')+'">'+t+(sy==s?(s=='name'?' ↑':' ↓'):'')+'</button></th>';
- summary('Рейтинг городов · '+num(current.length),num(n)+' подтверждено  ·  '+num(ads)+' архивных афиш без подтверждения  ·  '+num(future)+' предстоит. Номер показывает место в Европе при тех же фильтрах. Нажмите на город, чтобы открыть даты и источники.');
- dl=[['Место','Город','Страна','В выборке',...ys.map(String),'Подтверждено','Архив без подтверждения','Будущие анонсы','Среднее подтверждённых в год','Артистов и проектов','Отмены','Отмены прошедших дат с 2022','Подтверждено для расчёта отмен','Доля отмен, %','С учётом отмен','Язык, %','Язык, человек','Территория и год','По рождению, %','По рождению, человек','Прошлые афиши с неизвестным итогом при этих условиях','Доля подтверждённых среди прошедших без отмен, %'],...current.map(r=>[r.pos,r.name,r.co,r.n,...ys.map(y=>r['y'+y]),r.o,r.p,r.f,when=='future'||verdict=='ads'?'':r.o/span,r.a,r.x,r.xe,r.held,r.rate==null?'':r.rate*100,r.score,r.lang,C[r.k].lang?.[0],shortArea(C[r.k].lang),r.birth,r.birth==null?'':C[r.k].pop[1],r.open,r.cover==null?'':100*r.cover])];
+ const plans=plansVisible(),ps=planYears().map(y=>'Анонсы '+y+' · '+num(yearly(plans,y))).join('   ·   ');
+ const label=cityCompare()?num(n)+' подтверждено  ·  '+num(ads)+' архивных афиш без подтверждения. '+ps+'.':'Анонсировано '+num(future)+' событий.';
+ summary('Рейтинг городов · '+num(current.length),label+' Номер показывает место в Европе. '+(sy.startsWith('p')?'При сортировке по анонсам место получают только города с анонсами этого года.':'Нажмите на город для просмотра дат и источников.'));
+ dl=[['Место','Город','Страна',cityLabel(),...ys.map(y=>cityCompare()?String(y):'Анонсы '+y),...planYears().map(y=>'Анонсы '+y),'Подтверждено','Архив без подтверждения','Среднее подтверждённых в год','Артистов и проектов','Отмены','Отмены прошедших дат с 2022','Подтверждено для расчёта отмен','Доля отмен, %','С учётом отмен','Язык, %','Язык, человек','Территория и год','По рождению, %','По рождению, человек','Прошлые афиши с неизвестным итогом при этих условиях','Доля подтверждённых среди прошедших без отмен, %'],...current.map(r=>[r.pos,r.name,r.co,r.n,...ys.map(y=>r['y'+y]),...planYears().map(y=>r['p'+y]),r.o,r.p,when=='future'||verdict=='ads'?'':r.o/span,r.a,r.x,r.xe,r.held,r.rate==null?'':r.rate*100,r.score,r.lang,C[r.k].lang?.[0],shortArea(C[r.k].lang),r.birth,r.birth==null?'':C[r.k].pop[1],r.open,r.cover==null?'':100*r.cover])];
  if(!current.length)return empty();
  const max=Math.max(...current.map(r=>r.n),1),out=when=='future'||verdict=='ads';
  const caveat=sy=='cover'?'<p class="note">Доля подтверждений по прошлым датам без отмен помогает сравнить полноту архивов. Чем меньше найдено исходов, тем осторожнее стоит сравнивать города. Показатель не измеряет продажи.</p>':'';
- const bar='<div class="extras yearBar">'+segments([['years','По годам'],['metrics','Все показатели']],'layout',layout,'Вид таблицы городов')+'<span class="thin">'+(layout=='years'?'Нажмите на год, чтобы увидеть его лидеров. Кнопка «Всего» вернёт порядок за весь период.':'Статусы, язык, происхождение и отмены. Годы сохранены в CSV.')+'</span></div>';
- if(layout=='years')return bar+caveat+yearRanking(sy,th,ys,out,max);
- return bar+caveat+'<div class="box scroll"><table class="rankings"><thead><tr><th>№</th><th class="left"><button data-sort="name">Город</button></th>'+th('n','В выборке')+'<th>Подтверждено</th><th>Архив без<br>подтверждения</th><th>Предстоит</th><th>Подтв.<br>в год</th>'+th('a','Артисты')+th('x','Отмены')+th('rate','Доля<br>отмен')+th('lang','Русский язык')+th('birth','По рождению')+(sy=='score'?'<th>С поправкой</th>':sy=='last'?'<th>12 мес.</th>':sy=='cover'?'<th>Доля подтверждений</th>':'')+'<th></th></tr></thead><tbody>'+current.map(r=>{
+ const bar='<div class="extras yearBar">'+segments([['years','По годам'],['metrics','Все показатели']],'layout',layout,'Вид таблицы городов')+'<span class="thin">'+(layout=='years'?'Нажмите на год для сортировки. Заголовок «'+cityLabel()+'» вернёт порядок по итогу.':'Статусы, язык, происхождение и отмены. Годы сохранены в CSV.')+'</span></div>';
+ const note='<p class="planHint">'+(sy.startsWith('p')?'Сначала города с анонсами. Прошлые события в этот рейтинг не входят.':planHint())+'</p>';
+ if(layout=='years')return bar+note+caveat+yearRanking(sy,th,ys,out,max);
+ return bar+note+caveat+'<div class="box scroll"><table class="rankings"><thead><tr><th>№</th><th class="left"><button data-sort="name">Город</button></th>'+th('n',cityLabel())+planHead(th)+(when==='future'?ys.map(y=>th('y'+y,'Анонсы '+y)).join(''):'<th>Подтверждено</th><th>Архив без<br>подтверждения</th>')+'<th>Подтв.<br>в год</th>'+th('a','Артисты')+th('x','Отмены')+th('rate','Доля<br>отмен')+th('lang','Русский язык')+th('birth','По рождению')+(sy=='score'?'<th>С поправкой</th>':sy=='last'?'<th>12 мес.</th>':sy=='cover'?'<th>Доля подтверждений</th>':'')+'<th></th></tr></thead><tbody>'+current.map(r=>{
  const c=C[r.k],l=c.lang;
- return '<tr data-city="'+r.k+'"><td class="rankn">'+r.pos+'</td><td class="left">'+button(r.k)+'<small>'+esc(r.co)+'</small></td><td><div class="band"><span><i style="width:'+100*r.n/max+'%"></i></span><strong>'+num(r.n)+'</strong></div></td><td class="em">'+r.o+'</td><td class="past">'+r.p+'</td><td class="future">'+r.f+'</td><td>'+(out?'—':num(r.o/span,1))+'</td><td>'+r.a+'</td><td class="'+(r.x?'warn':'muted')+'">'+r.x+'</td><td title="'+r.xe+' отмен и '+r.held+' подтверждённых по прошедшим датам с 2022 года">'+pct(r.rate)+'</td><td>'+share(r.lang)+(l?'<small>'+(l[0]?num(l[0])+' чел. · ':'')+esc(shortArea(l))+'</small>':'')+'</td><td>'+share(r.birth)+(r.birth==null?'':'<small>'+num(c.pop[1])+' чел.</small>')+'</td>'+(['score','last'].includes(sy)?'<td>'+num(r[sy],sy=='score'?1:0)+'</td>':sy=='cover'?'<td class="em">'+pct(r.cover)+'</td>':'')+'<td>›</td></tr>'
+ return '<tr data-city="'+r.k+'"><td class="rankn">'+r.pos+'</td><td class="left">'+button(r.k)+'<small>'+esc(r.co)+'</small></td><td><div class="band"><span><i style="width:'+100*r.n/max+'%"></i></span><strong>'+num(r.n)+'</strong></div></td>'+planCells(r)+(when==='future'?ys.map(y=>'<td>'+r['y'+y]+'</td>').join(''):'<td class="em">'+r.o+'</td><td class="past">'+r.p+'</td>')+'<td>'+(out?'—':num(r.o/span,1))+'</td><td>'+r.a+'</td><td class="'+(r.x?'warn':'muted')+'">'+r.x+'</td><td title="'+r.xe+' отмен и '+r.held+' подтверждённых по прошедшим датам с 2022 года">'+pct(r.rate)+'</td><td>'+share(r.lang)+(l?'<small>'+(l[0]?num(l[0])+' чел. · ':'')+esc(shortArea(l))+'</small>':'')+'</td><td>'+share(r.birth)+(r.birth==null?'':'<small>'+num(c.pop[1])+' чел.</small>')+'</td>'+(['score','last'].includes(sy)?'<td>'+num(r[sy],sy=='score'?1:0)+'</td>':sy=='cover'?'<td class="em">'+pct(r.cover)+'</td>':'')+'<td>›</td></tr>'
  }).join('')+'</tbody></table></div><p class="hints">Среднее по подтверждённым за '+(period?'выбранный период':'пять календарных лет, включая неполный 2026-й')+'. Доля отмен учитывает только известные исходы с 2022 года до дня среза. Все отмены показаны отдельно от объёма событий. Прочерк означает отсутствие данных.</p>'
 }
 function eventText(i,inside=false){
@@ -551,14 +691,14 @@ function diary(){
 function artistsPage(){
  const grouped=artLayout=='group',ys=enabledYears();
  const source=[...ev,...posterRows(),...(val('gain')?[]:xx)];
- const rows=artistRows(source,grouped);
+ const rows=subsetRows(artistRows(source,grouped),grouped);
  const by=(a,b)=>artOrder=='name'?sortRU(a.a,b.a):artOrder=='cities'?b.cc.length-a.cc.length||artistCompare(a,b):artistCompare(a,b);
  const buckets=(grouped?categories:['']).map(c=>({c,rows:rows.filter(r=>r.c===c).sort(by)})).filter(b=>b.rows.length);
  const names=uniq(rows.filter(r=>r.list.length).map(r=>r.a)).length;
- summary('Рейтинг артистов · '+names,(artOrder=='n'?'Сначала идут артисты с наибольшим числом событий.':artOrder=='cities'?'Сначала идут артисты с наибольшим числом городов.':'Артисты идут по алфавиту.')+' Нажмите на имя, чтобы сравнить города, или раскройте список дат в последнем столбце.');
+ summary('Рейтинг артистов · '+names,(artOrder=='n'?'Сначала идут артисты с наибольшим числом событий.':artOrder=='cities'?'Сначала идут артисты с наибольшим числом городов.':'Артисты идут по алфавиту.')+' Раскройте сумму, чтобы увидеть исходные имена и совпадения. В последнем столбце доступны города и даты.');
  const options=[['n','По числу выступлений ↓'],['cities','По числу городов ↓'],['name','По алфавиту ↑']];
- const bar='<div class="extras artistBar">'+segments([['group','По категориям'],['full','Общий рейтинг']],'alist',artLayout,'Группировка артистов')+'<select id="artOrder" aria-label="Порядок артистов">'+options.map(([id,n])=>'<option value="'+id+'" '+(artOrder==id?'selected':'')+'>'+n+'</option>').join('')+'</select><input type="search" class="pick" id="pickArtist" value="'+esc(artQuery)+'" placeholder="Найти имя в рейтинге" aria-label="Поиск по артистам">'+(mode!==2||val('format')?'<button class="btn" data-allcats>Показать все категории</button>':'')+'</div>';
- dl=[['Место','Категория','Имя','Всего',...ys.map(String),'Городов','Подтверждено','Только архив','Будущие даты','Отмены','Города','Впервые подтверждён после версии 3','Впервые встречается после версии 3']];
+ const bar='<div class="extras artistBar">'+segments([['group','По категориям'],['full','Общий рейтинг']],'alist',artLayout,'Группировка артистов')+'<select id="combine" aria-label="Группы и солисты"><option value="yes" '+(combine?'selected':'')+'>Группы и солисты вместе</option><option value="no" '+(!combine?'selected':'')+'>Каждое имя отдельно</option></select><select id="artOrder" aria-label="Порядок артистов">'+options.map(([id,n])=>'<option value="'+id+'" '+(artOrder==id?'selected':'')+'>'+n+'</option>').join('')+'</select><input type="search" class="pick" id="pickArtist" value="'+esc(artQuery)+'" placeholder="Найти имя в рейтинге" aria-label="Поиск по артистам">'+(mode!==2||val('format')?'<button class="btn" data-allcats>Показать все категории</button>':'')+'</div>';
+ dl=[['Место','Категория','Имя','Всего',...ys.map(String),'Городов','Подтверждено','Только архив','Будущие даты','Отмены','Города','Впервые подтверждён после версии 3','Впервые встречается после версии 3','По исходным именам','До объединения','Исключено из суммы','Совместных событий','Основание','Источники связи']];
  if(!rows.length)return bar+empty();
  const max=Math.max(1,...rows.map(r=>Math.max(0,...ys.map(y=>yearly(r.list,y)))));
  const head='<thead><tr><th>№</th><th class="left">Артист или программа</th><th>Всего'+(artOrder=='n'?' ↓':'')+'</th><th>Города'+(artOrder=='cities'?' ↓':'')+'</th>'+ys.map(y=>'<th class="yrCell">'+y+'</th>').join('')+'<th>Подтв.</th><th>Архив</th><th>Впереди</th><th>Отмены</th><th class="left">География и даты</th></tr></thead>';
@@ -567,19 +707,23 @@ function artistsPage(){
   const tr=part.map((r,j)=>{
    const {a,list,x,cc}=r,cities=cc.map(([k,z])=>C[k].name+' ('+z.length+')').join(', '),o=byStatus(list,'ok'),p=byStatus(list,'past'),f=byStatus(list,'future');
    const rank=list.length?j+1:'',nrow=dl.length;
-   dl.push([rank,r.cats,a,list.length,...ys.map(y=>yearly(list,y)),cc.length,o,p,f,x.length,cities,D.new.includes(a)?'Да':'',D.fresh.includes(a)?'Да':'']);
-   return '<tr data-find="'+esc(norm(a))+'" data-idx="'+nrow+'"><td class="rankn">'+(rank||'—')+'</td><td class="left">'+artistName(r)+'<small class="typ">'+esc(r.cats)+'</small>'+(D.new.includes(a)?'<small class="ok">Впервые подтверждено</small>':D.fresh.includes(a)?'<small>Впервые в базе</small>':'')+(D.ru[a]?'<small>'+url(D.ru[a],'Выступление в РФ')+'</small>':'')+'</td><td class="totalA"><b>'+list.length+'</b></td><td>'+cc.length+'</td>'+yearCols(list,ys,max)+'<td class="em">'+o+'</td><td class="past">'+p+'</td><td class="future">'+f+'</td><td>'+x.length+'</td><td class="left fit"><details><summary>'+esc(cities||'Только отмены')+'</summary><div>'+[...list,...x].sort(desc).map(i=>'<div class="mini inline">'+button(i.k)+' · '+fmt(i.d)+' '+esc(i.time)+' · '+esc(i.format)+' · '+STATUS[i.s]+' '+url(i.links[0],'Источник')+'</div>').join('')+'</div></details></td></tr>'
+   dl.push([rank,r.cats,a,list.length,...ys.map(y=>yearly(list,y)),cc.length,o,p,f,x.length,cities,D.new.includes(a)?'Да':'',D.fresh.includes(a)?'Да':'',compactBreakdown(r),r.raw??list.length,r.less||0,r.cross?.length||0,r.g?.why,r.g?.urls.join(' | ')]);
+   const child=r.g?'<tr class="subfamily" id="extra'+nrow+'" hidden><td colspan="'+(ys.length+9)+'">'+familyPanel(r)+'</td></tr>':'';
+   return '<tr class="'+(r.g?'hasFamily':'')+'" data-find="'+esc(groupSearch(r))+'" data-idx="'+nrow+'"><td class="rankn">'+(rank||'—')+'</td><td class="left">'+(r.g?familyButton(r,nrow):artistName(r))+'<small class="typ">'+esc(r.cats)+'</small>'+(D.new.includes(a)?'<small class="ok">Впервые подтверждено</small>':D.fresh.includes(a)?'<small>Впервые в базе</small>':'')+(D.ru[a]?'<small>'+url(D.ru[a],'Выступление в РФ')+'</small>':'')+'</td><td class="totalA">'+(r.g?'<button class="sum8" aria-controls="extra'+nrow+'" aria-label="Состав суммы · '+esc(a)+'" aria-expanded="false" data-expand="'+nrow+'">'+list.length+'</button>':'<b>'+list.length+'</b>')+'</td><td>'+cc.length+'</td>'+yearCols(list,ys,max)+'<td class="em">'+o+'</td><td class="past">'+p+'</td><td class="future">'+f+'</td><td>'+x.length+'</td><td class="left fit"><details><summary>'+esc(cities||'Только отмены')+'</summary><div>'+[...list,...x].sort(desc).map(i=>'<div class="mini inline">'+button(i.k)+' · '+fmt(i.d)+' '+esc(i.time)+' · '+esc(i.format)+' · '+STATUS[i.s]+' '+url(i.links[0],'Источник')+'</div>').join('')+'</div></details></td></tr>'+child
   }).join('');
   return '<section class="artistSection" id="cat'+categories.indexOf(c)+'"><h3>'+(c?catName(c):'Общий рейтинг')+' <small> · '+decl(part.filter(r=>r.list.length).length,'имя','имени','имён')+'</small></h3><div class="box scroll"><table class="statTable arts">'+head+'<tbody>'+tr+'</tbody></table></div></section>'
  }).join('');
  const jumps=grouped&&buckets.length>1?'<div class="catJumps">'+buckets.map(({c,rows})=>'<button class="btn" data-jump="'+categories.indexOf(c)+'">'+catName(c)+' · '+rows.filter(r=>r.list.length).length+'</button>').join('')+'</div>':'';
- return bar+jumps+'<p class="hints">Каждый участник совместного вечера получает одну запись, город тоже одну. У артиста с разными программами здесь '+(grouped?'отдельная строка в каждой категории.':'одна строка по всем выбранным категориям.')+' Отмены не входят в итог. Метки новизны даны относительно версии 3.</p><div id="noArtist" hidden class="box empty">Совпадений нет. Измените имя или вид мероприятия.</div>'+table
+ return bar+jumps+'<p class="hints">'+(combine?'Группа и солист получают одну запись за совместный вечер. Чтобы сравнить исходные строки, выберите «Каждое имя отдельно».':'Сейчас одно выступление может быть указано у нескольких участников.')+' У артиста с разными программами здесь '+(grouped?'отдельная строка в каждой категории.':'одна строка по всем выбранным категориям.')+' Отмены не входят в итог. Метки новизны даны относительно версии 3.</p><div id="noArtist" hidden class="box empty">Совпадений нет. Измените имя или вид мероприятия.</div>'+table
 }
 function matchArtistRows(){
  const q=norm(artQuery);
  for(const sec of document.querySelectorAll('.artistSection')){
   const trs=[...sec.querySelectorAll('[data-find]')];
-  for(const tr of trs)tr.hidden=!tr.dataset.find.includes(q);
+  for(const tr of trs){
+    tr.hidden=!tr.dataset.find.includes(q);
+    if(tr.hidden)foldFamily(tr.dataset.idx,false)
+   }
   sec.hidden=!trs.some(t=>!t.hidden);
   sec.querySelector('.scroll').scrollTop=0;
   const b=document.querySelector('[data-jump="'+sec.id.slice(3)+'"]');
@@ -610,10 +754,11 @@ function checkSheet(){
 }
 function method(){
  summary('Как устроено исследование','Срез на 16 декабря 2026 года. Сведения о будущих выступлениях могут измениться. Архив неравномерен по странам, артистам и годам.');
- return `<div class="research"><article class="box content prose"><h3>Как сравнивать города и артистов</h3>
- <p>В версии 7 использованы те же записи и источники, что в версии 6. В таблице «По годам» сумма годовых столбцов равна итогу строки. Нажатие на год меняет порядок городов, а фильтр «Год» ограничивает саму выборку. Насыщенность ячейки показывает число событий относительно максимума в видимых годовых ячейках.</p>
- <p>Во вкладке «Рейтинг артистов» кнопка «Показать все категории» снимает ограничение по виду мероприятия. Рейтинг по категориям считает отдельно выступления одного человека в разных форматах. Все музыкальные форматы входят в «Концерты», включая классику при выборе соответствующей базы. В общем рейтинге у каждого имени одна строка. При равном числе выступлений выше тот, у кого больше городов, затем имена идут по алфавиту. Строки с одними отменами остаются без номера. Поиск по имени сохраняет места.</p>
- <h3>Что изменилось в версии 6</h3>
+ return `<div class="research"><article class="box content prose"><h3>Что изменилось в версии 8</h3>
+<p>Реестр событий совпадает с версией 7. В рейтинге городов прошлые события и анонсы разделены. Зелёный столбец показывает анонсы 2027 года за весь год при выбранных типе, исполнителе и выборке. Фильтры свидетельств и года прошлого на него не действуют. В режиме «Всё вместе» рядом появляется и оставшаяся часть 2026 года. В режиме «Только анонсы» итог охватывает только будущие даты.</p>
+<p>В рейтинге артистов по умолчанию объединены 16 наборов связанных имён. Нажмите на сумму для проверки расчёта. Участники одного события внутри одной суммы учитываются однократно. Строки с одними отменами идут в конце без номера. При равном числе событий выше тот, у кого больше городов, затем имена идут по алфавиту. В режиме «Каждое имя отдельно» доступны исходные строки.</p>
+<p>Формат задаётся отдельно для каждого события. В разных категориях у артиста могут быть разные суммы. Для итога по всем жанрам выберите «Все мероприятия» и «Общий рейтинг». Объединение не меняет статистику городов, отмен, посещаемости или Spotify.</p>
+<h3>Что изменилось в версии 6</h3>
  <p>Во всей базе подтверждено <strong>${num(D.delta.total)}</strong> событий. В версии 5 было ${num(D.delta.previous)}. У ${num(D.delta.raised)} прежних афиш появились свидетельства проведения. Найдены ещё ${num(D.delta.added)} события, которых в базе не было. Объединено ${num(D.delta.dedup)} повторных объявлений и старых дат переносов. Отдельно проверены отмены. Снято прежних отметок — ${num(D.delta.removedX)}, выявлено отмен — ${num(D.delta.addedX)}.</p>
  <p>В архиве осталось <strong>${num(D.delta.past)}</strong> афиш с неизвестным исходом. У ${num(D.delta.checked)} из них в карточках есть подробности первичного поиска. Видеозапись с другой датой, похожая афиша и проданные до начала билеты не подтверждают выступление. Не по всем датам удалось проверить все источники.</p>
  <p>Выберите «Все мероприятия» и «Вся база», затем в поле «Проверка» выберите новые подтверждения. Рейтинг пересчитается по ним. Вкладка «Все даты» показывает основания и ссылки. При отборе новых подтверждений показатели отмен по-прежнему учитывают всю историю в выбранном периоде. Вкладка отмен снимает этот отбор.</p>
@@ -640,16 +785,18 @@ function method(){
 function openCity(k,what='all',count=55){
  const r=base.find(z=>z.k==k),m=C[k],f=m.extra,p=m.pop;if(!r)return;
  if(tab==2)what='cancel';
- $('dtitle').textContent=m.name;$('dsub').textContent=m.co+'  ·  '+r.n+' в выборке  ·  '+r.x+' отмен';
+ if(what==='all'&&!r.n&&r.plan.length)what=r.p2027?'p2027':'p2026';
+ const isPlan=what==='p2027'||what==='p2026';
+ $('dtitle').textContent=m.name;$('dsub').textContent=m.co+'  ·  '+r.n+(cityCompare()?' в прошлом':' в выборке')+(cityCompare()?'  ·  анонсы 2027 · '+r.p2027:'')+'  ·  '+r.x+' отмен';
   let bio=p?'<details open><summary>'+num(p[1])+' · '+esc(p[2])+'</summary><p>'+esc(p[4])+' · '+esc(p[3])+'</p><p>'+esc(p[7])+' '+url(p[5],'Источник')+'</p>'+(f?'<p><b>'+(f[0]?num(f[0])+' · ':'')+esc(f[1])+'</b> · '+esc(f[2])+'</p><p>'+esc(f[4])+' '+url(f[3],'Источник')+'</p>':'')+'</details>':'<p class="thin">Сопоставимых данных о жителях не найдено.</p>';
  if(m.den)bio+='<p class="note">'+share(origin(m))+' · '+num(p[1])+' из '+num(m.den[0])+' жителей. '+esc(m.den[2])+' '+url(m.den[1],'Источник')+'</p>';
  bio+=langCard(m.lang,'Русский язык')||'<p class="hints">Доля жителей по языку для этой территории не установлена.</p>';
  if(D.lc[m.iso])bio+=langCard(D.lc[m.iso],'Русский язык по стране или части страны').replace('<details open>','<details>');
 
- let list=what=='cancel'?r.can:what=='all'?r.list:r.list.filter(i=>i.s==what);
- list=list.slice().sort(when=='future'?sortByTime:desc);
- let y=(what=='cancel'?uniq(list.map(i=>+i.d.slice(0,4))).sort():enabledYears()).map(v=>'<span>'+list.filter(i=>i.d.startsWith(v)).length+'<small>'+v+'</small></span>').join('');
- $('details').innerHTML='<div class="subnav">'+[['all','В выборке',r.n],['ok','Подтверждено',r.o],['past','Архив',r.p],['future','Впереди',r.f],['cancel','Отмены',r.x]].filter(d=>d[2]&& (tab!=2||d[0]=='cancel')).map(([id,t,n])=>'<button class="btn '+(id==what?'dark':'')+'" data-sub="'+id+'">'+t+' · '+n+'</button>').join('')+'</div><div class="row">'+y+'</div>'+(what=='cancel'?'':localArtists(list))+'<div class="thin">'+uniq(list.map(i=>norm(i.v)).filter(Boolean)).length+' разных обозначений площадок в источниках. '+(r.rate!=null?'Отмены среди известных исходов с 2022 года · '+r.xe+' / '+(r.xe+r.held)+' ('+pct(r.rate)+').':'')+'</div><details><summary>Население и источники · язык '+share(r.lang)+' · по рождению '+share(r.birth)+'</summary>'+bio+'</details><h3>События · '+list.length+'</h3>'+list.slice(0,count).map(i=>eventText(i,true)).join('')+(count<list.length?'<button class="btn showall" data-sub="'+what+'" data-count="'+(count+100)+'">Загрузить ещё</button>':'');
+ let list=isPlan?r.plan.filter(i=>i.d.startsWith(what.slice(1))):what=='cancel'?r.can:what=='all'?r.list:r.list.filter(i=>i.s==what);
+ list=list.slice().sort(isPlan||when=='future'?sortByTime:desc);
+ let y=(what=='cancel'||isPlan?uniq(list.map(i=>+i.d.slice(0,4))).sort():liveYears()).map(v=>'<span>'+list.filter(i=>i.d.startsWith(v)).length+'<small>'+v+'</small></span>').join('');
+ $('details').innerHTML='<div class="subnav">'+[['all',cityCompare()?'Прошлое':'В выборке',r.n],['ok','Подтверждено',r.o],['past','Архив',r.p],['future','Впереди',r.f],...planYears().map(y=>['p'+y,'Анонсы '+y,r['p'+y]]),['cancel','Отмены',r.x]].filter(d=>d[2]&& (tab!=2||d[0]=='cancel')).map(([id,t,n])=>'<button class="btn '+(id==what?'dark':'')+'" data-sub="'+id+'">'+t+' · '+n+'</button>').join('')+'</div><div class="row">'+y+'</div>'+(what=='cancel'?'':localArtists(list))+'<div class="thin">'+uniq(list.map(i=>norm(i.v)).filter(Boolean)).length+' разных обозначений площадок в источниках. '+(r.rate!=null?'Отмены среди известных исходов с 2022 года · '+r.xe+' / '+(r.xe+r.held)+' ('+pct(r.rate)+').':'')+'</div><details><summary>Население и источники · язык '+share(r.lang)+' · по рождению '+share(r.birth)+'</summary>'+bio+'</details><h3>События · '+list.length+'</h3>'+list.slice(0,count).map(i=>eventText(i,true)).join('')+(count<list.length?'<button class="btn showall" data-sub="'+what+'" data-count="'+(count+100)+'">Загрузить ещё</button>':'');
  city=k;if(!$('drawer').open)$('drawer').showModal();if(count==55)$('drawer').scrollTop=0
 }
 function decl(n,a,b,c){return n+' '+(n%100>=11&&n%100<=14?c:n%10==1?a:n%10>=2&&n%10<=4?b:c)}
@@ -662,7 +809,7 @@ function render(){
  }
  assemble();
  const staticTab=[4,8].includes(tab),x=tab==2,cal=tab==9,vis=tab==1;
- for(let op of $('sort').options)if(!op.value.startsWith('y'))op.disabled=when=='future'&&['score','rate','last','cover'].includes(op.value);
+ for(let op of $('sort').options)if(!/^[yp]/.test(op.value))op.disabled=when=='future'&&['score','rate','last','cover'].includes(op.value);
  if($('sort').selectedOptions[0].disabled)$('sort').value='n';
  $('filters').hidden=staticTab;$('statuswrap').hidden=x||vis;$('timewrap').hidden=vis;
  $('controls').style.gridTemplateColumns=(x||vis)&&window.innerWidth>820?'repeat(2,minmax(0,1fr))':'';
@@ -671,22 +818,32 @@ function render(){
  for(const [key,value]of [['tab',tab],['time',when],['verdict',verdict],['mode',mode]]){
  document.querySelectorAll('button[data-'+key+']').forEach(b=>{let ok=b.dataset[key]==value;b.classList.toggle('on',ok);b.setAttribute('aria-pressed',String(ok))})}
  const currentScope=val('scope');
+ $('sort').options[0].textContent=cityCompare()?'По прошлым событиям':'По числу событий';
+ for(const op of $('sort').options)if(op.value.startsWith('p'))op.hidden=op.disabled;
+ const extraYear=$('sort').querySelector('[value="y2027"]');extraYear.hidden=extraYear.disabled;
  $('context').textContent=({'Основная':'Русскоязычные программы и репертуар. Вся база включает ещё три выборки.','Вся база':'Включены классика, международные туры и смежные программы.','Классика':'Академическая музыка из приложенного перечня.','Международная сцена':'Состав публики может сильно отличаться от аудитории Линды.','Смежная сцена':'Язык программ отличается или не установлен. Сравнивайте отдельно.'})[currentScope];
  const fs=[val('profile')!='all'&&choice('profile'),val('omit')&&('кроме '+byMenu(val('omit'))),val('proof')&&choice('proof'),tick('regular')&&'без фестивалей',tick('stadium')&&'без стадионов',tick('char')&&'без благотворительных',tick('match')&&'отмены у выступавших',val('cause')].filter(Boolean);
  $('advanced').classList.toggle('on',!!fs.length);$('advanced').querySelector('span').textContent='Фильтры'+(fs.length?' · '+fs.length:'');
  if(fs.length)$('context').textContent=fs.join(' · ');
  if(val('gain'))$('context').textContent='В отборе '+num(ev.length)+'. Из них по фан-архивам '+num(ev.filter(i=>i.proof.length==1&&i.proof[0]=='Фан-архив').length)+'. Для доли отмен взят весь выбранный период.'+(fs.length?' '+fs.join(' · '):'');
  const shown=staticTab?E:x?xx:vis?ev.filter(i=>i.num):tab==3?ev.filter(i=>C[i.k].pop?.[6]=='cens_21cob_r3'):ev;
- const cnt=years.map(y=>shown.filter(i=>i.d.startsWith(y)).length),n26=shown.filter(i=>i.d.startsWith('2026')&&i.d<'2026-12-16').length;
+ const cnt=years.map(y=>cityCompare()&&y===2027?yearly(plansVisible(),y):shown.filter(i=>i.d.startsWith(y)).length),n26=shown.filter(i=>i.d.startsWith('2026')&&i.d<'2026-12-16').length;
  $('yr').innerHTML=years.map((y,j)=>'<div class="'+(cnt[j]?'':'zero')+'"><b>'+num(cnt[j])+'</b><i style="height:'+Math.max(1,70*cnt[j]/Math.max(1,...cnt))+'px;--done:'+100*n26/(cnt[4]||1)+'%"></i>'+y+'</div>').join('');
  $('subtitle').textContent=[x?'Отмены':'События',num(shown.length),'Города и территории',uniq(shown.map(i=>i.k)).length,'Страны',uniq(shown.map(i=>C[i.k].co)).length,'Артисты и программы',uniq(shown.flatMap(i=>i.a).filter(a=>staticTab||keepArtist(a))).length].map((t,j)=>j%2?' '+t:(j?'   ·   ':'')+t).join('');
+ if(cityCompare()){
+  $('subtitle').textContent='В прошлом '+num(shown.length)+' · Городов с прошлыми датами '+uniq(shown.map(i=>i.k)).length+' · Стран '+uniq(shown.map(i=>C[i.k].co)).length+' · Анонсы 2027 отдельно · '+num(cnt[5]);
+  $('yr').lastElementChild.title='Анонсы 2027 года не входят в итог прошлого';
+ }
  if(x&&shown.some(i=>i.d<'2022'))$('subtitle').textContent+='  ·  '+shown.filter(i=>i.d<'2022').length+' до 2022 года';
  dl=[];viewRows=shown;
  $('view').innerHTML=tab==0?ranking():tab==3?analysis():tab==5?artistsPage():tab==7?demography():tab==4?method():tab==8?checkSheet():diary();
  $('dl').hidden=dl.length<2;$('dates').hidden=staticTab||[1,2,6,9].includes(tab)||!shown.length;if(tab===5)matchArtistRows();
+ $('dates').textContent=cityCompare()?'↓ Прошлые даты':'↓ Даты';
+ $('plansDownload').hidden=!cityCompare()||!plansVisible().length;
+ for(const n of document.querySelectorAll('.rankings td.rankn'))if(!n.textContent)n.textContent='—';
 }
 function reset(target=0){
- layout='years';artLayout='group';artOrder='n';artQuery='';
+ layout='years';artLayout='group';artOrder='n';artQuery='';combine=true;
  selected=[];mode=0;when='past';verdict='ok';limit=70;tab=target;
  for(let el of document.querySelectorAll('#filters input')){if(el.type=='checkbox')el.checked=false;else el.value=''}
  for(let el of document.querySelectorAll('#filters select'))el.selectedIndex=0;
@@ -723,6 +880,7 @@ function useArtist(a,fromLink,genre=''){
 function refresh(){limit=70;render()}
 function topView(){document.querySelector('nav').scrollIntoView({block:'start'});$('nav').querySelector('.on')?.scrollIntoView({block:'nearest',inline:'nearest'})}
 $('dl').onclick=()=>csv(tab===5&&artQuery?[dl[0],...[...document.querySelectorAll('tr[data-idx]:not([hidden])')].map(tr=>dl[+tr.dataset.idx])]:dl,'Линда — '+tabs[tab]);
+$('plansDownload').onclick=()=>csv(eventRows(plansVisible().sort(sortByTime)),'Линда — анонсы отдельно');
 $('dates').onclick=()=>csv(eventRows(viewRows.slice().sort(sortByTime)),'Линда — даты');
 $('country').onclick=()=>toggle('countryBox','country');$('advanced').onclick=()=>toggle('panel','advanced');
 $('apply').onclick=()=>toggle('countryBox','country',false);$('all').onclick=()=>{selected=[];document.querySelectorAll('#countries input').forEach(i=>i.checked=false);refresh()};
@@ -745,9 +903,10 @@ $('filters').addEventListener('change',e=>{
 document.addEventListener('input',e=>{if(e.target.id=='pickArtist'){
  if(tab===8){for(const tr of document.querySelectorAll('.checks tr[data-find]'))tr.hidden=!tr.dataset.find.includes(norm(e.target.value));return}
  artQuery=e.target.value;matchArtistRows()}});
-document.addEventListener('change',e=>{if(e.target.id=='artOrder'){artOrder=e.target.value;refresh()}});
+document.addEventListener('change',e=>{if(e.target.id==='combine'){combine=e.target.value==='yes';refresh()}if(e.target.id=='artOrder'){artOrder=e.target.value;refresh()}});
 document.addEventListener('click',e=>{
  let target=e.target.closest('button,[data-city],[data-pt]');if(!target)return;const d=target.dataset;
+ if(d.yearplan){openCity(d.place,'p'+d.yearplan);return}
  if(d.city){openCity(d.city);return}
  if(d.sub){openCity(city,d.sub,Number(d.count||55));return}
  if(d.pt){const r=plotData[+d.pt];$('point').innerHTML=r.ks.map(k=>button(k)).join(' ')+' · '+num(r.x)+' жителей · '+r.y+' событий';return}
@@ -755,6 +914,7 @@ document.addEventListener('click',e=>{
  if(d.sort){$('sort').value=d.sort;refresh();return}
  if(d.cal!==undefined){$('year').value=d.cal;refresh();return}
  if(d.layout){layout=d.layout;refresh();return}
+ if(d.expand){foldFamily(d.expand,$('extra'+d.expand).hidden);return}
  if(d.alist){artLayout=d.alist;refresh();return}
  if(d.jump!=null){$('cat'+d.jump)?.scrollIntoView({block:'start'});return}
  if(d.allcats!=null){selectCategory('');refresh();return}
@@ -778,5 +938,22 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('keydown',e=>{if(e.key=='Escape')toggle('countryBox','country',false);if(e.target.hasAttribute('data-pt')&&['Enter',' '].includes(e.key)){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}});
 reset();render();
+function openSample(){
+ const id=location.hash.slice(1);
+ const pages={cities:0,artists:5,events:6,cancellations:2,population:7,methods:4,attendance:1,correlation:3,calendar:9,audit:8,plans:0,secret:5,bg:5,mak:5,all:0};
+ if(!Object.hasOwn(pages,id))return;
+ reset();switchTab(pages[id]);
+ if(id==='plans')$('sort').value='p2027';
+ if(id==='calendar')$('year').value='2027';
+ if(id==='all'){when='all';verdict='all';mode=2}
+ const key={secret:'Фоменко',bg:'Гребенщиков',mak:'Макаревич'}[id];
+ if(key)artQuery=key;
+ render();
+ const match=key&&document.querySelector('.arts tr[data-idx]:not([hidden])');
+ if(match){foldFamily(match.dataset.idx,true);$('view').scrollIntoView({block:'start'})}
+ else if(id==='plans')$('summary').scrollIntoView({block:'start'});
+}
+window.addEventListener('hashchange',openSample);
+openSample();
 
 </script></body></html>
